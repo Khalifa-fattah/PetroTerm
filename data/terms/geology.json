@@ -1,0 +1,221 @@
+[
+  {
+    "id": "source-rock",
+    "term_en": "Source Rock",
+    "term_ar": "الصخر المصدر",
+    "category": "geology",
+    "definition_en": "An organic-rich rock capable of generating hydrocarbons when subjected to suitable thermal maturation.",
+    "definition_ar": "صخر رسوبي غني بالمادة العضوية يمكنه توليد الهيدروكربونات عند تعرضه لظروف نضج حراري مناسبة.",
+    "formula": "Evaluated using TOC, Rock-Eval and maturity indicators.",
+    "unit": "TOC %, S1/S2, Tmax",
+    "related_terms": [
+      "Kerogen",
+      "maturity",
+      "migration",
+      "petroleum system"
+    ],
+    "applications": "تحديد مصدر النفط والغاز في النظام البترولي.",
+    "example": "A shale with elevated TOC may be a candidate source rock, but maturity and kerogen type must also be assessed.",
+    "notes": "ارتفاع TOC وحده لا يثبت أن الصخر ولّد كميات تجارية."
+  },
+  {
+    "id": "reservoir-rock",
+    "term_en": "Reservoir Rock",
+    "term_ar": "الصخر المكمني",
+    "category": "geology",
+    "definition_en": "A rock body with sufficient porosity and permeability to store and transmit hydrocarbons.",
+    "definition_ar": "صخر يمتلك مسامية ونفاذية تسمحان بتخزين الهيدروكربونات ونقلها بمعدلات قابلة للإنتاج.",
+    "formula": "Characterized by porosity, permeability and saturation.",
+    "unit": "%, mD, fraction",
+    "related_terms": [
+      "Source rock",
+      "seal",
+      "trap",
+      "porosity"
+    ],
+    "applications": "تحديد الطبقات التي يمكن أن تحتوي على تراكمات هيدروكربونية منتجة.",
+    "example": "Sandstone and carbonate rocks are common reservoir lithologies.",
+    "notes": "تختلف جودة المكمن بشدة حسب الترسيب والتحوير اللاحق."
+  },
+  {
+    "id": "cap-rock-seal",
+    "term_en": "Cap Rock / Seal",
+    "term_ar": "صخر الغطاء أو الحاجز",
+    "category": "geology",
+    "definition_en": "A low-permeability rock that restricts upward or lateral migration of hydrocarbons.",
+    "definition_ar": "صخر منخفض النفاذية يمنع أو يحد من هجرة الهيدروكربونات خارج المصيدة.",
+    "formula": "Seal capacity is assessed from capillary entry pressure and integrity.",
+    "unit": "MPa, psi",
+    "related_terms": [
+      "Trap",
+      "fault seal",
+      "capillary pressure"
+    ],
+    "applications": "المحافظة على تراكم الهيدروكربونات داخل المصيدة.",
+    "example": "Shale and evaporites can act as seals depending on geology.",
+    "notes": "سلامة الغطاء تعتمد على الاستمرارية والضغط الشعري والتشققات."
+  },
+  {
+    "id": "anticline",
+    "term_en": "Anticline",
+    "term_ar": "طية محدبة",
+    "category": "geology",
+    "definition_en": "An arch-shaped fold in rock layers, commonly convex upward.",
+    "definition_ar": "طية جيولوجية تكون الطبقات فيها محدبة إلى أعلى، وقد تشكل مصيدة تركيبية إذا توافرت شروط الإغلاق والغطاء.",
+    "formula": "Mapped from structural contours and seismic interpretation.",
+    "unit": "m, ft, degrees",
+    "related_terms": [
+      "Structural trap",
+      "fault",
+      "closure"
+    ],
+    "applications": "تحديد المصائد التركيبية المحتملة.",
+    "example": "An anticline is not automatically a hydrocarbon trap; closure and seal are required.",
+    "notes": "وجود الطية وحده لا يضمن وجود النفط."
+  },
+  {
+    "id": "kerogen",
+    "term_en": "Kerogen",
+    "term_ar": "الكيروجين",
+    "category": "geology",
+    "definition_en": "Insoluble organic matter in sedimentary rocks that generates hydrocarbons on heating.",
+    "definition_ar": "مادة عضوية غير ذائبة في الصخور الرسوبية تولد الهيدروكربونات بالحرارة.",
+    "formula": "Classified using HI and OI (van Krevelen diagram).",
+    "unit": "mg HC/g TOC",
+    "related_terms": [
+      "source rock",
+      "maturity",
+      "TOC"
+    ],
+    "applications": "تقييم نوع الناتج المتوقع نفطاً أو غازاً.",
+    "example": "Type I and II are oil-prone; type III is gas-prone.",
+    "notes": "النضج يغير خصائصه."
+  },
+  {
+    "id": "migration",
+    "term_en": "Migration",
+    "term_ar": "هجرة الهيدروكربونات",
+    "category": "geology",
+    "definition_en": "Movement of hydrocarbons from the source rock to reservoirs or the surface.",
+    "definition_ar": "انتقال الهيدروكربونات من الصخر المصدر إلى المكمن أو السطح.",
+    "formula": "Driven mainly by buoyancy and pressure differences.",
+    "unit": "km",
+    "related_terms": [
+      "source rock",
+      "trap",
+      "carrier bed"
+    ],
+    "applications": "تقييم النظام البترولي.",
+    "example": "Primary migration leaves the source; secondary occurs in carrier beds.",
+    "notes": "توقيت الهجرة مقارنة بتكون المصيدة حاسم."
+  },
+  {
+    "id": "trap",
+    "term_en": "Trap",
+    "term_ar": "المصيدة",
+    "category": "geology",
+    "definition_en": "A geological configuration that retains hydrocarbons.",
+    "definition_ar": "ترتيب جيولوجي يحتجز الهيدروكربونات ويمنع هجرتها.",
+    "formula": "Volume controlled by closure and spill point.",
+    "unit": "m",
+    "related_terms": [
+      "seal",
+      "anticline",
+      "stratigraphic trap"
+    ],
+    "applications": "تحديد مواقع التنقيب.",
+    "example": "Salt domes can create several trap types.",
+    "notes": "تكون تركيبية أو طبقية أو مشتركة."
+  },
+  {
+    "id": "fault",
+    "term_en": "Fault",
+    "term_ar": "الصدع",
+    "category": "geology",
+    "definition_en": "A fracture along which rock blocks have moved.",
+    "definition_ar": "كسر في الصخور حدثت على امتداده إزاحة.",
+    "formula": "Throw = vertical component of displacement",
+    "unit": "m",
+    "related_terms": [
+      "fault seal",
+      "trap",
+      "horst",
+      "graben"
+    ],
+    "applications": "تحديد المصائد وفهم اتصال المكمن.",
+    "example": "Normal faults form under extension.",
+    "notes": "قد يكون الصدع حاجزاً أو ممراً للموائع."
+  },
+  {
+    "id": "salt-dome",
+    "term_en": "Salt Dome",
+    "term_ar": "القبة الملحية",
+    "category": "geology",
+    "definition_en": "A dome-shaped structure formed by upward movement of salt.",
+    "definition_ar": "تركيب قبابي ينشأ من صعود الملح لانخفاض كثافته ولدونته.",
+    "formula": "Mapped from seismic and gravity data.",
+    "unit": "km",
+    "related_terms": [
+      "diapir",
+      "trap",
+      "evaporite"
+    ],
+    "applications": "تكوين مصائد على جوانبها وأعلاها.",
+    "example": "Common in the Gulf of Mexico.",
+    "notes": "الحفر عبر الملح له تحديات خاصة."
+  },
+  {
+    "id": "sandstone",
+    "term_en": "Sandstone",
+    "term_ar": "الحجر الرملي",
+    "category": "geology",
+    "definition_en": "A clastic sedimentary rock composed mainly of sand-size grains.",
+    "definition_ar": "صخر رسوبي فتاتي يتكون أساساً من حبيبات بحجم الرمل.",
+    "formula": "Grain size 0.0625 to 2 mm (Wentworth).",
+    "unit": "mm",
+    "related_terms": [
+      "reservoir rock",
+      "porosity",
+      "clastic"
+    ],
+    "applications": "من أهم صخور المكامن.",
+    "example": "Well-sorted sandstones tend to have higher porosity.",
+    "notes": "الإسمنتة والطين يقللان جودته."
+  },
+  {
+    "id": "carbonate-rock",
+    "term_en": "Carbonate Rock",
+    "term_ar": "الصخور الكربونية",
+    "category": "geology",
+    "definition_en": "Sedimentary rocks composed mainly of carbonate minerals such as calcite and dolomite.",
+    "definition_ar": "صخور رسوبية تتكون أساساً من معادن كربونية مثل الكالسيت والدولوميت.",
+    "formula": "Classified by Dunham or Folk schemes.",
+    "unit": "%",
+    "related_terms": [
+      "limestone",
+      "dolomite",
+      "vugs"
+    ],
+    "applications": "مكامن رئيسية في الشرق الأوسط.",
+    "example": "Dolomitization can improve porosity.",
+    "notes": "عدم تجانسها يصعب التنبؤ بخصائصها."
+  },
+  {
+    "id": "sedimentary-basin",
+    "term_en": "Sedimentary Basin",
+    "term_ar": "الحوض الرسوبي",
+    "category": "geology",
+    "definition_en": "A depression in the crust where sediments accumulate over geological time.",
+    "definition_ar": "منخفض في القشرة الأرضية تتراكم فيه الرواسب عبر الزمن الجيولوجي.",
+    "formula": "Studied by basin modelling of burial and thermal history.",
+    "unit": "km²",
+    "related_terms": [
+      "source rock",
+      "subsidence",
+      "rift"
+    ],
+    "applications": "الإطار العام للتنقيب عن النفط.",
+    "example": "The Muglad Basin in Sudan is a rift basin.",
+    "notes": "وجود الحوض لا يضمن نظاماً بترولياً فعالاً."
+  }
+]

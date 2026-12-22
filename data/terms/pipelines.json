@@ -1,0 +1,214 @@
+[
+  {
+    "id": "pipeline",
+    "term_en": "Pipeline",
+    "term_ar": "خط الأنابيب",
+    "category": "pipelines",
+    "definition_en": "A system of connected pipes transporting fluids over distance.",
+    "definition_ar": "منظومة أنابيب متصلة لنقل الموائع لمسافات.",
+    "formula": "Barlow: P = 2 S t / D",
+    "unit": "km, in",
+    "related_terms": [
+      "pump station",
+      "pigging",
+      "SCADA"
+    ],
+    "applications": "نقل النفط والغاز والمنتجات.",
+    "example": "Barlow estimates pressure from wall stress.",
+    "notes": "التصميم الفعلي يضيف معاملات أمان وفق الكود."
+  },
+  {
+    "id": "flow-assurance",
+    "term_en": "Flow Assurance",
+    "term_ar": "ضمان الجريان",
+    "category": "pipelines",
+    "definition_en": "Keeping production flowing despite hydrates, wax, asphaltenes and scale.",
+    "definition_ar": "ضمان استمرار الجريان رغم الهيدرات والشمع والأسفلتين والقشور.",
+    "formula": "Operating conditions compared with deposition envelopes.",
+    "unit": "°C, psi",
+    "related_terms": [
+      "hydrates",
+      "wax",
+      "insulation"
+    ],
+    "applications": "تصميم وتشغيل خطوط آمنة ومستمرة.",
+    "example": "Critical in deepwater flowlines.",
+    "notes": "الوقاية أرخص غالباً من إزالة الانسداد."
+  },
+  {
+    "id": "gas-hydrates",
+    "term_en": "Gas Hydrates",
+    "term_ar": "هيدرات الغاز",
+    "category": "pipelines",
+    "definition_en": "Ice-like solids of water and gas formed at high pressure and low temperature.",
+    "definition_ar": "مواد صلبة شبيهة بالثلج من الماء والغاز تتكون بضغط عالٍ وحرارة منخفضة.",
+    "formula": "Hammerschmidt: ΔT = K W / (M (100 − W))",
+    "unit": "°C",
+    "related_terms": [
+      "methanol",
+      "MEG",
+      "dehydration"
+    ],
+    "applications": "منع انسداد الخطوط.",
+    "example": "Methanol injection lowers formation temperature.",
+    "notes": "إزالة السداد بخفض الضغط من جهة واحدة خطرة."
+  },
+  {
+    "id": "pigging",
+    "term_en": "Pigging",
+    "term_ar": "تنظيف وفحص الخطوط بالمكاشط",
+    "category": "pipelines",
+    "definition_en": "Running a device through a pipeline to clean or inspect it.",
+    "definition_ar": "تمرير أداة داخل الخط لتنظيفه أو فحصه.",
+    "formula": "Pig travel time = Line volume / Flow rate",
+    "unit": "h",
+    "related_terms": [
+      "smart pig",
+      "wax",
+      "corrosion"
+    ],
+    "applications": "إزالة الرواسب وكشف العيوب.",
+    "example": "Smart pigs detect metal loss.",
+    "notes": "تحتاج مصائد إطلاق واستقبال."
+  },
+  {
+    "id": "wax-deposition",
+    "term_en": "Wax Deposition",
+    "term_ar": "ترسب الشمع",
+    "category": "pipelines",
+    "definition_en": "Precipitation of paraffin on pipe walls below the wax appearance temperature.",
+    "definition_ar": "ترسب البارافين على جدران الأنابيب تحت درجة ظهور الشمع.",
+    "formula": "Risk when wall temperature < WAT",
+    "unit": "°C",
+    "related_terms": [
+      "pour point",
+      "pigging",
+      "inhibitor"
+    ],
+    "applications": "تخطيط التسخين والعزل والتنظيف.",
+    "example": "Waxy crudes may need heated lines.",
+    "notes": "خام مزيج النيل معروف بشمعيته العالية."
+  },
+  {
+    "id": "corrosion",
+    "term_en": "Corrosion",
+    "term_ar": "التآكل",
+    "category": "pipelines",
+    "definition_en": "Deterioration of metal by reaction with its environment.",
+    "definition_ar": "تدهور المعدن نتيجة تفاعله مع الوسط المحيط.",
+    "formula": "Rate (mpy) = 534 W / (D A T)",
+    "unit": "mpy, mm/y",
+    "related_terms": [
+      "inhibitor",
+      "CP",
+      "sour service"
+    ],
+    "applications": "إدارة سلامة المنشآت.",
+    "example": "W in mg, D in g/cm³, A in in², T in hours.",
+    "notes": "CO2 وH2S من أهم مسبباته في النفط."
+  },
+  {
+    "id": "cathodic-protection",
+    "term_en": "Cathodic Protection",
+    "term_ar": "الحماية الكاثودية",
+    "category": "pipelines",
+    "definition_en": "Preventing corrosion by making the structure an electrochemical cathode.",
+    "definition_ar": "منع التآكل بجعل المنشأة قطباً سالباً كهروكيميائياً.",
+    "formula": "Common criterion: −850 mV vs Cu/CuSO4",
+    "unit": "mV",
+    "related_terms": [
+      "sacrificial anode",
+      "coating"
+    ],
+    "applications": "حماية الخطوط المدفونة والمنشآت البحرية.",
+    "example": "Zinc and aluminium serve as sacrificial anodes.",
+    "notes": "تكمل الطلاء ولا تغني عنه."
+  },
+  {
+    "id": "reynolds-number",
+    "term_en": "Reynolds Number",
+    "term_ar": "رقم رينولدز",
+    "category": "pipelines",
+    "definition_en": "Ratio of inertial to viscous forces in a flow.",
+    "definition_ar": "نسبة قوى القصور إلى قوى اللزوجة في الجريان.",
+    "formula": "Re = ρ v D / μ",
+    "unit": "dimensionless",
+    "related_terms": [
+      "laminar flow",
+      "turbulent flow",
+      "friction factor"
+    ],
+    "applications": "تحديد نمط الجريان.",
+    "example": "In pipes Re below about 2100 is laminar.",
+    "notes": "يجب توحيد الوحدات."
+  },
+  {
+    "id": "pressure-drop",
+    "term_en": "Pressure Drop",
+    "term_ar": "فقد الضغط",
+    "category": "pipelines",
+    "definition_en": "Reduction of pressure along a flow path.",
+    "definition_ar": "انخفاض الضغط على طول مسار الجريان.",
+    "formula": "Darcy-Weisbach: ΔP = f (L/D) (ρ v²/2)",
+    "unit": "Pa, psi",
+    "related_terms": [
+      "friction factor",
+      "pump station"
+    ],
+    "applications": "تحديد حجم الأنابيب والمضخات.",
+    "example": "Halving diameter raises losses sharply at fixed rate.",
+    "notes": "المعادلة لا تشمل تغير الارتفاع."
+  },
+  {
+    "id": "pump-station",
+    "term_en": "Pump Station",
+    "term_ar": "محطة الضخ",
+    "category": "pipelines",
+    "definition_en": "A facility adding pressure to keep liquids moving in a pipeline.",
+    "definition_ar": "منشأة تضيف ضغطاً لاستمرار حركة السوائل في الخط.",
+    "formula": "Hydraulic power = ΔP × Q",
+    "unit": "kW",
+    "related_terms": [
+      "pipeline",
+      "pressure drop"
+    ],
+    "applications": "تعويض فقد الضغط.",
+    "example": "Stations are spaced along long export lines.",
+    "notes": "خطوط الغاز تستخدم محطات ضغط بالضواغط."
+  },
+  {
+    "id": "storage-tank",
+    "term_en": "Storage Tank",
+    "term_ar": "صهريج التخزين",
+    "category": "pipelines",
+    "definition_en": "A vessel for holding crude oil or products.",
+    "definition_ar": "وعاء لتخزين الخام أو المنتجات.",
+    "formula": "Volume = π D² h / 4",
+    "unit": "bbl, m³",
+    "related_terms": [
+      "floating roof",
+      "tank gauging"
+    ],
+    "applications": "موازنة الإنتاج والنقل.",
+    "example": "Floating roofs reduce vapour losses.",
+    "notes": "يلزمها أحواض احتواء للتسرب."
+  },
+  {
+    "id": "scada",
+    "term_en": "SCADA",
+    "term_ar": "نظام التحكم الإشرافي وجمع البيانات",
+    "category": "pipelines",
+    "definition_en": "A system for remote monitoring and control of field facilities.",
+    "definition_ar": "نظام للمراقبة والتحكم عن بعد بالمنشآت الحقلية.",
+    "formula": "No universal formula.",
+    "unit": "Signals",
+    "related_terms": [
+      "RTU",
+      "PLC",
+      "leak detection"
+    ],
+    "applications": "تشغيل الخطوط والحقول وكشف التسرب.",
+    "example": "Operators can close valves remotely.",
+    "notes": "الأمن السيبراني جزء من سلامته."
+  }
+]

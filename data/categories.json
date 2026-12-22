@@ -1,0 +1,86 @@
+[
+  {
+    "id": "reservoir",
+    "en": "Reservoir Engineering",
+    "ar": "هندسة المكامن",
+    "description": "Rock and fluid properties, reserves, pressure and reservoir performance."
+  },
+  {
+    "id": "drilling",
+    "en": "Drilling Engineering",
+    "ar": "هندسة الحفر",
+    "description": "Well construction, drilling fluids, hydraulics and well control."
+  },
+  {
+    "id": "production",
+    "en": "Production Engineering",
+    "ar": "هندسة الإنتاج",
+    "description": "Well performance, artificial lift, flow assurance and production operations."
+  },
+  {
+    "id": "geology",
+    "en": "Petroleum Geology",
+    "ar": "الجيولوجيا النفطية",
+    "description": "Petroleum systems, sedimentary rocks, structures and traps."
+  },
+  {
+    "id": "petrophysics",
+    "en": "Petrophysics & Well Logging",
+    "ar": "البتروفيزياء وتسجيل الآبار",
+    "description": "Formation evaluation, log interpretation and rock properties."
+  },
+  {
+    "id": "processing",
+    "en": "Petroleum Processing & Gas",
+    "ar": "معالجة النفط والغاز",
+    "description": "Separation, treatment, gas processing and sweetening."
+  },
+  {
+    "id": "hse",
+    "en": "HSE & Field Operations",
+    "ar": "السلامة والعمليات الحقلية",
+    "description": "Safety, environment, risk and field operations."
+  },
+  {
+    "id": "completion",
+    "en": "Completion Engineering",
+    "ar": "هندسة إكمال الآبار",
+    "description": "Casing, cementing, perforating, and downhole completion tools."
+  },
+  {
+    "id": "economics",
+    "en": "Petroleum Economics",
+    "ar": "اقتصاديات النفط والغاز",
+    "description": "Project evaluation, cash flow, CAPEX, OPEX and economic indicators."
+  },
+  {
+    "id": "geophysics",
+    "en": "Geophysics & Exploration",
+    "ar": "الجيوڤيزياء والاستكشاف",
+    "description": "Seismic surveys, data acquisition, subsurface imaging and interpretation."
+  },
+  {
+    "id": "offshore",
+    "en": "Offshore Operations",
+    "ar": "العمليات البحرية",
+    "description": "Offshore platforms, drilling rigs, subsea systems and marine logistics."
+  },
+  {
+    "id": "pipelines",
+    "en": "Pipelines & Transportation",
+    "ar": "خطوط الأنابيب والنقل",
+    "description": "Pipeline design, fluid flow, pumping stations and transportation networks."
+  },
+  {
+    "id": "refining",
+    "en": "Petroleum Refining",
+    "ar": "تكرير النفط",
+    "description": "Distillation, cracking, reforming and petroleum product manufacturing."
+  },
+  {
+    "id": "well-testing",
+    "en": "Well Testing",
+    "ar": "اختبار الآبار",
+    "description": "Pressure transient analysis, DST, flow testing and well performance evaluation."
+  }
+]

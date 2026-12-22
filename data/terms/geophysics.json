@@ -1,0 +1,210 @@
+[
+  {
+    "id": "seismic-survey",
+    "term_en": "Seismic Survey",
+    "term_ar": "المسح السيزمي",
+    "category": "geophysics",
+    "definition_en": "Recording reflected sound waves to image subsurface structures.",
+    "definition_ar": "تسجيل الموجات المنعكسة لتصوير التراكيب تحت السطحية.",
+    "formula": "Depth = Velocity × Two-way time / 2",
+    "unit": "ms, m",
+    "related_terms": [
+      "reflection",
+      "geophone",
+      "3D seismic"
+    ],
+    "applications": "استكشاف المصائد وتحديد مواقع الآبار.",
+    "example": "2000 m/s and TWT of 1 s gives 1000 m.",
+    "notes": "السرعة تتغير مع العمق فيلزم نموذج سرعة."
+  },
+  {
+    "id": "acoustic-impedance",
+    "term_en": "Acoustic Impedance",
+    "term_ar": "الممانعة الصوتية",
+    "category": "geophysics",
+    "definition_en": "Product of rock density and wave velocity.",
+    "definition_ar": "حاصل ضرب كثافة الصخر في سرعة الموجة.",
+    "formula": "Z = ρ × V",
+    "unit": "kg/m²·s",
+    "related_terms": [
+      "reflection coefficient",
+      "inversion"
+    ],
+    "applications": "تفسير الانعكاسات وتقدير خصائص الصخور.",
+    "example": "Impedance contrast produces reflections.",
+    "notes": "يتأثر بالموائع والمسامية والليثولوجيا."
+  },
+  {
+    "id": "reflection-coefficient",
+    "term_en": "Reflection Coefficient",
+    "term_ar": "معامل الانعكاس",
+    "category": "geophysics",
+    "definition_en": "Ratio of reflected to incident wave amplitude at an interface.",
+    "definition_ar": "نسبة سعة الموجة المنعكسة إلى الساقطة عند السطح الفاصل.",
+    "formula": "R = (Z2 − Z1) / (Z2 + Z1)",
+    "unit": "dimensionless",
+    "related_terms": [
+      "acoustic impedance",
+      "synthetic seismogram"
+    ],
+    "applications": "إنشاء الأثر السيزمي الاصطناعي.",
+    "example": "Z1=5 and Z2=7 give R = 0.167.",
+    "notes": "المعادلة للسقوط العمودي."
+  },
+  {
+    "id": "3d-seismic",
+    "term_en": "3D Seismic",
+    "term_ar": "المسح السيزمي ثلاثي الأبعاد",
+    "category": "geophysics",
+    "definition_en": "Dense seismic acquisition producing a volume image of the subsurface.",
+    "definition_ar": "مسح كثيف ينتج صورة حجمية لباطن الأرض.",
+    "formula": "Fold = number of traces per common midpoint bin",
+    "unit": "fold",
+    "related_terms": [
+      "seismic survey",
+      "attributes",
+      "4D seismic"
+    ],
+    "applications": "رسم دقيق للمكامن والصدوع.",
+    "example": "Time slices reveal ancient channels.",
+    "notes": "أعلى كلفة من ثنائي الأبعاد."
+  },
+  {
+    "id": "4d-seismic",
+    "term_en": "4D Seismic",
+    "term_ar": "المسح السيزمي رباعي الأبعاد",
+    "category": "geophysics",
+    "definition_en": "Repeated 3D surveys to monitor reservoir changes over time.",
+    "definition_ar": "تكرار المسح ثلاثي الأبعاد لمراقبة تغيرات المكمن مع الزمن.",
+    "formula": "Difference = Monitor survey − Baseline survey",
+    "unit": "amplitude, ms",
+    "related_terms": [
+      "3D seismic",
+      "water flooding"
+    ],
+    "applications": "تتبع جبهة الماء والغاز.",
+    "example": "Used to locate bypassed oil.",
+    "notes": "يحتاج تكرارية عالية في التسجيل."
+  },
+  {
+    "id": "migration-seismic",
+    "term_en": "Migration (Seismic)",
+    "term_ar": "الإزاحة السيزمية",
+    "category": "geophysics",
+    "definition_en": "Processing step that moves reflections to their true subsurface positions.",
+    "definition_ar": "خطوة معالجة تعيد الانعكاسات إلى مواقعها الحقيقية.",
+    "formula": "Depends on an accurate velocity model.",
+    "unit": "m",
+    "related_terms": [
+      "velocity model",
+      "PSDM"
+    ],
+    "applications": "تحسين دقة صورة التراكيب.",
+    "example": "Migration collapses diffractions.",
+    "notes": "تختلف تماماً عن هجرة الهيدروكربونات."
+  },
+  {
+    "id": "gravity-survey",
+    "term_en": "Gravity Survey",
+    "term_ar": "مسح الجاذبية",
+    "category": "geophysics",
+    "definition_en": "Measurement of gravity variations caused by density contrasts.",
+    "definition_ar": "قياس تغيرات الجاذبية الناتجة عن اختلاف كثافة الصخور.",
+    "formula": "Bouguer anomaly after standard corrections.",
+    "unit": "mGal",
+    "related_terms": [
+      "salt dome",
+      "basin",
+      "magnetic survey"
+    ],
+    "applications": "استكشاف أولي للأحواض.",
+    "example": "Salt often produces a negative anomaly.",
+    "notes": "تفسيره غير وحيد الحل."
+  },
+  {
+    "id": "magnetic-survey",
+    "term_en": "Magnetic Survey",
+    "term_ar": "المسح المغناطيسي",
+    "category": "geophysics",
+    "definition_en": "Mapping variations in the Earth's magnetic field.",
+    "definition_ar": "رسم تغيرات المجال المغناطيسي للأرض.",
+    "formula": "Anomaly = Measured field − Reference field",
+    "unit": "nT",
+    "related_terms": [
+      "basement",
+      "gravity survey"
+    ],
+    "applications": "تقدير عمق صخور القاعدة.",
+    "example": "Airborne surveys cover large areas quickly.",
+    "notes": "الصخور الرسوبية ضعيفة المغناطيسية عادة."
+  },
+  {
+    "id": "vertical-seismic-profile-vsp",
+    "term_en": "Vertical Seismic Profile (VSP)",
+    "term_ar": "المقطع السيزمي العمودي",
+    "category": "geophysics",
+    "definition_en": "Seismic recording with receivers inside a borehole.",
+    "definition_ar": "تسجيل سيزمي بمستقبلات داخل البئر.",
+    "formula": "Average velocity = Depth / One-way vertical time",
+    "unit": "m/s",
+    "related_terms": [
+      "check shot",
+      "well tie"
+    ],
+    "applications": "ربط بيانات البئر بالمسح السطحي.",
+    "example": "Check shots calibrate the time-depth relation.",
+    "notes": "يغطي منطقة محدودة حول البئر."
+  },
+  {
+    "id": "bright-spot",
+    "term_en": "Bright Spot",
+    "term_ar": "البقعة اللامعة",
+    "category": "geophysics",
+    "definition_en": "A local strong seismic amplitude that may indicate gas.",
+    "definition_ar": "سعة سيزمية قوية موضعياً قد تدل على وجود غاز.",
+    "formula": "Evaluated with AVO analysis.",
+    "unit": "amplitude",
+    "related_terms": [
+      "AVO",
+      "direct hydrocarbon indicator"
+    ],
+    "applications": "ترتيب فرص التنقيب.",
+    "example": "Gas sands can lower impedance sharply.",
+    "notes": "قد تنتج عن أسباب غير الغاز."
+  },
+  {
+    "id": "geophone",
+    "term_en": "Geophone",
+    "term_ar": "الجيوفون",
+    "category": "geophysics",
+    "definition_en": "A sensor that converts ground motion into an electrical signal.",
+    "definition_ar": "مجس يحول حركة الأرض إلى إشارة كهربائية.",
+    "formula": "Output is proportional to particle velocity.",
+    "unit": "V/(m/s)",
+    "related_terms": [
+      "hydrophone",
+      "seismic survey"
+    ],
+    "applications": "التسجيل السيزمي على اليابسة.",
+    "example": "Hydrophones are used in water.",
+    "notes": "جودة تثبيته بالأرض تؤثر على الإشارة."
+  },
+  {
+    "id": "amplitude-versus-offset-avo",
+    "term_en": "Amplitude Versus Offset (AVO)",
+    "term_ar": "تغير السعة مع البعد",
+    "category": "geophysics",
+    "definition_en": "Analysis of reflection amplitude change with source-receiver distance.",
+    "definition_ar": "تحليل تغير سعة الانعكاس مع المسافة بين المصدر والمستقبل.",
+    "formula": "Shuey: R(θ) ≈ A + B sin²θ",
+    "unit": "dimensionless",
+    "related_terms": [
+      "bright spot",
+      "Vp/Vs",
+      "inversion"
+    ],
+    "applications": "التمييز المحتمل بين موائع المكمن.",
+    "example": "A and B are intercept and gradient.",
+    "notes": "يحتاج معالجة تحافظ على السعات."
+  }
+]

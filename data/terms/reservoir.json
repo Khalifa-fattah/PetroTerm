@@ -1,0 +1,367 @@
+[
+  {
+    "id": "porosity",
+    "term_en": "Porosity",
+    "term_ar": "المسامية",
+    "category": "reservoir",
+    "definition_en": "The fraction of the bulk rock volume occupied by pore spaces.",
+    "definition_ar": "نسبة حجم الفراغات المسامية إلى الحجم الكلي للصخر. وهي مقياس لقدرة الصخر على تخزين الموائع، ولا تعني بالضرورة أن المسامات متصلة.",
+    "formula": "φ = Vp / Vb × 100%",
+    "unit": "% (fraction)",
+    "related_terms": [
+      "Bulk volume",
+      "pore volume",
+      "effective porosity",
+      "permeability"
+    ],
+    "applications": "تقييم سعة التخزين في المكمن وتقدير النفط أو الغاز الموجود في الصخور.",
+    "example": "If pore volume is 18 cm³ and bulk volume is 60 cm³, porosity = 18/60 × 100 = 30%.",
+    "notes": "يفترض المثال أن أحجام المسام والحجم الكلي مقاسان على أساس متوافق."
+  },
+  {
+    "id": "permeability",
+    "term_en": "Permeability",
+    "term_ar": "النفاذية",
+    "category": "reservoir",
+    "definition_en": "A measure of a rock's ability to transmit fluids through connected pores.",
+    "definition_ar": "مقياس قدرة الصخر على تمرير الموائع عبر المسامات المتصلة. تعتمد على بنية المسامات واتصالها، وليست مرادفاً للمسامية.",
+    "formula": "k = Q μ L / (A ΔP)  (Darcy, consistent units)",
+    "unit": "darcy (D), millidarcy (mD)",
+    "related_terms": [
+      "Absolute permeability",
+      "effective permeability",
+      "relative permeability",
+      "porosity"
+    ],
+    "applications": "تقدير قابلية المكمن لإنتاج النفط والغاز والماء.",
+    "example": "For Q=1 cm³/s, μ=1 cP, L=1 cm, A=1 cm² and ΔP=1 atm, k=1 D under the conventional Darcy unit system.",
+    "notes": "قانون دارسي للجريان الخطي أحادي الطور؛ يجب توحيد الوحدات."
+  },
+  {
+    "id": "specific-gravity-sg",
+    "term_en": "Specific Gravity (SG)",
+    "term_ar": "الكثافة النوعية",
+    "category": "reservoir",
+    "definition_en": "The ratio of a substance's density to the density of a reference substance at specified conditions.",
+    "definition_ar": "نسبة كثافة المادة إلى كثافة مادة مرجعية عند شروط محددة. للسوائل النفطية تكون المادة المرجعية عادة الماء عند درجة حرارة محددة.",
+    "formula": "SG = ρfluid / ρwater",
+    "unit": "Dimensionless",
+    "related_terms": [
+      "Density",
+      "API gravity",
+      "temperature"
+    ],
+    "applications": "مقارنة كثافة النفط والماء وتوصيف الموائع.",
+    "example": "If oil density is 850 kg/m³ and reference water density is 1000 kg/m³, SG = 0.85.",
+    "notes": "يجب ذكر درجة الحرارة المرجعية عند إجراء مقارنة دقيقة."
+  },
+  {
+    "id": "density",
+    "term_en": "Density",
+    "term_ar": "الكثافة",
+    "category": "reservoir",
+    "definition_en": "Mass per unit volume of a substance.",
+    "definition_ar": "كتلة المادة لكل وحدة حجم. تتغير كثافة الموائع النفطية مع الضغط ودرجة الحرارة والتركيب.",
+    "formula": "ρ = m / V",
+    "unit": "kg/m³, g/cm³, lb/ft³",
+    "related_terms": [
+      "Specific gravity",
+      "API gravity",
+      "pressure",
+      "temperature"
+    ],
+    "applications": "توصيف النفط والغاز والماء وحسابات الموائع والهيدروستاتيك.",
+    "example": "A sample has mass 170 g and volume 200 cm³. Density = 0.85 g/cm³ = 850 kg/m³.",
+    "notes": "تأكد من توافق وحدات الكتلة والحجم."
+  },
+  {
+    "id": "water-saturation-sw",
+    "term_en": "Water Saturation (Sw)",
+    "term_ar": "التشبع المائي",
+    "category": "reservoir",
+    "definition_en": "The fraction of pore volume occupied by water.",
+    "definition_ar": "نسبة حجم المسامات المشغولة بالماء إلى حجم المسامات الكلي. ويُعبّر عنه غالباً كنسبة مئوية أو كسر عشري.",
+    "formula": "Sw = Vw / Vp",
+    "unit": "fraction or %",
+    "related_terms": [
+      "Oil saturation",
+      "gas saturation",
+      "porosity",
+      "irreducible water saturation"
+    ],
+    "applications": "تقدير توزيع الموائع داخل المسامات وتقييم صافي الطبقة المنتجة.",
+    "example": "If water occupies 12 cm³ of a 40 cm³ pore volume, Sw = 0.30 = 30%.",
+    "notes": "في نظام ثلاثي الأطوار: Sw + So + Sg = 1."
+  },
+  {
+    "id": "oil-saturation-so",
+    "term_en": "Oil Saturation (So)",
+    "term_ar": "التشبع النفطي",
+    "category": "reservoir",
+    "definition_en": "The fraction of pore volume occupied by oil.",
+    "definition_ar": "نسبة حجم المسامات المشغولة بالنفط إلى حجم المسامات الكلي.",
+    "formula": "So = Vo / Vp",
+    "unit": "fraction or %",
+    "related_terms": [
+      "Water saturation",
+      "gas saturation",
+      "pore volume"
+    ],
+    "applications": "تقدير كمية النفط الموجودة داخل المسامات.",
+    "example": "If Vo=20 cm³ and Vp=40 cm³, So=50%.",
+    "notes": "في نظام ثنائي الطور نفط/ماء: So + Sw = 1."
+  },
+  {
+    "id": "gas-saturation-sg",
+    "term_en": "Gas Saturation (Sg)",
+    "term_ar": "التشبع الغازي",
+    "category": "reservoir",
+    "definition_en": "The fraction of pore volume occupied by gas.",
+    "definition_ar": "نسبة حجم المسامات المشغولة بالغاز إلى حجم المسامات الكلي.",
+    "formula": "Sg = Vg / Vp",
+    "unit": "fraction or %",
+    "related_terms": [
+      "Oil saturation",
+      "water saturation",
+      "gas cap"
+    ],
+    "applications": "تقييم توزيع الغاز داخل المكمن.",
+    "example": "If gas occupies 8 cm³ of 40 cm³ pore volume, Sg=20%.",
+    "notes": "يجب أن يكون مجموع تشبعات الأطوار الموجودة مساوياً 1."
+  },
+  {
+    "id": "formation-volume-factor-bo",
+    "term_en": "Formation Volume Factor (Bo)",
+    "term_ar": "معامل حجم تكوين النفط",
+    "category": "reservoir",
+    "definition_en": "The volume of oil at reservoir conditions divided by its volume at standard surface conditions.",
+    "definition_ar": "نسبة حجم النفط عند ظروف المكمن إلى حجمه عند الظروف القياسية السطحية.",
+    "formula": "Bo = Reservoir oil volume / Stock-tank oil volume",
+    "unit": "RB/STB or m³/m³",
+    "related_terms": [
+      "Solution gas-oil ratio",
+      "bubble-point pressure",
+      "oil shrinkage"
+    ],
+    "applications": "تحويل أحجام النفط بين ظروف المكمن والسطح وحساب موازنة المواد.",
+    "example": "If 1.2 reservoir m³ corresponds to 1.0 standard m³, Bo=1.2 m³/m³.",
+    "notes": "تختلف الشروط القياسية باختلاف النظام والمعيار المستخدم."
+  },
+  {
+    "id": "gas-formation-volume-factor-bg",
+    "term_en": "Gas Formation Volume Factor (Bg)",
+    "term_ar": "معامل حجم تكوين الغاز",
+    "category": "reservoir",
+    "definition_en": "The volume occupied by a quantity of gas at reservoir conditions relative to its standard-condition volume.",
+    "definition_ar": "معامل يربط حجم الغاز عند ظروف المكمن بحجمه عند الظروف القياسية.",
+    "formula": "Bg = Reservoir gas volume / Standard gas volume",
+    "unit": "rb/scf or m³/Sm³",
+    "related_terms": [
+      "Gas compressibility factor",
+      "pressure",
+      "temperature"
+    ],
+    "applications": "تحويل أحجام الغاز بين المكمن والسطح.",
+    "example": "For an idealized calculation, use the real-gas equation with consistent standard and reservoir conditions.",
+    "notes": "يعتمد حسابه على الضغط والحرارة ومعامل الانضغاط Z."
+  },
+  {
+    "id": "solution-gas-oil-ratio-rs",
+    "term_en": "Solution Gas-Oil Ratio (Rs)",
+    "term_ar": "نسبة الغاز المذاب إلى النفط",
+    "category": "reservoir",
+    "definition_en": "The volume of gas dissolved in oil at reservoir conditions, expressed per stock-tank oil volume.",
+    "definition_ar": "حجم الغاز المذاب في النفط عند ظروف المكمن مقسوماً على حجم النفط عند الظروف القياسية.",
+    "formula": "Rs = Dissolved gas volume / Stock-tank oil volume",
+    "unit": "scf/STB or Sm³/Sm³",
+    "related_terms": [
+      "Bo",
+      "bubble-point pressure",
+      "PVT analysis"
+    ],
+    "applications": "تحليل سلوك النفط أثناء انخفاض الضغط والإنتاج.",
+    "example": "If 150 scf of dissolved gas is associated with 1 STB oil, Rs=150 scf/STB.",
+    "notes": "يجب توضيح شروط قياس حجم الغاز."
+  },
+  {
+    "id": "bubble-point-pressure",
+    "term_en": "Bubble-Point Pressure",
+    "term_ar": "ضغط نقطة الفقاعة",
+    "category": "reservoir",
+    "definition_en": "The pressure at which the first gas bubble comes out of solution from oil as pressure decreases at a specified temperature.",
+    "definition_ar": "الضغط الذي تبدأ عنده أول فقاعة غاز بالتحرر من النفط عند خفض الضغط ودرجة حرارة ثابتة.",
+    "formula": "Determined from PVT analysis; at Pb, free gas first appears.",
+    "unit": "psi, kPa, bar",
+    "related_terms": [
+      "Rs",
+      "Bo",
+      "solution gas",
+      "PVT"
+    ],
+    "applications": "تحديد سلوك المكمن فوق وتحت ضغط التشبع.",
+    "example": "Usually measured in a laboratory PVT experiment rather than calculated from a single universal formula.",
+    "notes": "يعتمد على تركيب النفط ودرجة الحرارة."
+  },
+  {
+    "id": "compressibility",
+    "term_en": "Compressibility",
+    "term_ar": "قابلية الانضغاط",
+    "category": "reservoir",
+    "definition_en": "The fractional change in volume per unit change in pressure, with sign convention commonly handled explicitly.",
+    "definition_ar": "مقياس التغير النسبي في الحجم نتيجة تغير الضغط. تختلف صياغته باختلاف نوع المادة والاصطلاح المستخدم.",
+    "formula": "c = -(1/V)(dV/dP)",
+    "unit": "1/Pa, 1/psi",
+    "related_terms": [
+      "Rock compressibility",
+      "fluid compressibility",
+      "total compressibility"
+    ],
+    "applications": "نمذجة تغير أحجام الموائع والصخور مع الضغط.",
+    "example": "For small changes, ΔV/V ≈ -c ΔP.",
+    "notes": "انتبه لإشارة المعادلة وتعريف الضغط المستخدم."
+  },
+  {
+    "id": "original-oil-in-place-ooip",
+    "term_en": "Original Oil in Place (OOIP)",
+    "term_ar": "النفط الأصلي في المكمن",
+    "category": "reservoir",
+    "definition_en": "The total volume of oil initially present in a reservoir.",
+    "definition_ar": "الحجم الكلي للنفط الموجود أصلاً في المكمن قبل الإنتاج.",
+    "formula": "OOIP (STB) = 7758 × A × h × φ × (1 − Sw) / Boi",
+    "unit": "STB",
+    "related_terms": [
+      "porosity",
+      "water saturation",
+      "Bo",
+      "recovery factor"
+    ],
+    "applications": "تقدير الموارد وتقييم الحقول.",
+    "example": "A in acres and h in feet for the 7758 constant.",
+    "notes": "ليس كل النفط في المكمن قابلاً للاستخراج."
+  },
+  {
+    "id": "recovery-factor",
+    "term_en": "Recovery Factor",
+    "term_ar": "معامل الاستخلاص",
+    "category": "reservoir",
+    "definition_en": "The fraction of hydrocarbons in place that can be recovered.",
+    "definition_ar": "نسبة الهيدروكربونات القابلة للاستخلاص من الكمية الأصلية.",
+    "formula": "RF = Recoverable volume / Volume in place × 100%",
+    "unit": "%",
+    "related_terms": [
+      "OOIP",
+      "reserves",
+      "EOR"
+    ],
+    "applications": "تقدير الاحتياطي وتقييم خطط التطوير.",
+    "example": "40 MMSTB from 100 MMSTB in place gives RF = 40%.",
+    "notes": "يتغير مع آلية الدفع والتقنية والاقتصاد."
+  },
+  {
+    "id": "relative-permeability",
+    "term_en": "Relative Permeability",
+    "term_ar": "النفاذية النسبية",
+    "category": "reservoir",
+    "definition_en": "Ratio of effective permeability of a phase to a reference permeability.",
+    "definition_ar": "نسبة النفاذية الفعالة لمائع إلى نفاذية مرجعية عند وجود أكثر من طور.",
+    "formula": "kr = k_effective / k_reference",
+    "unit": "fraction",
+    "related_terms": [
+      "permeability",
+      "saturation",
+      "wettability"
+    ],
+    "applications": "محاكاة الجريان متعدد الأطوار.",
+    "example": "Water kr increases as water saturation rises.",
+    "notes": "تعتمد على التشبع وتاريخ تغيره."
+  },
+  {
+    "id": "capillary-pressure",
+    "term_en": "Capillary Pressure",
+    "term_ar": "الضغط الشعري",
+    "category": "reservoir",
+    "definition_en": "Pressure difference across the interface between two immiscible fluids in pores.",
+    "definition_ar": "فرق الضغط عبر السطح الفاصل بين مائعين غير ممتزجين داخل المسام.",
+    "formula": "Pc = 2σ cosθ / r",
+    "unit": "psi, kPa",
+    "related_terms": [
+      "wettability",
+      "interfacial tension",
+      "transition zone"
+    ],
+    "applications": "تحديد توزيع التشبع وسماكة المنطقة الانتقالية.",
+    "example": "Smaller pore throats give higher capillary pressure.",
+    "notes": "المعادلة المبسطة تفترض أنبوباً شعرياً أسطوانياً."
+  },
+  {
+    "id": "wettability",
+    "term_en": "Wettability",
+    "term_ar": "قابلية البلل",
+    "category": "reservoir",
+    "definition_en": "The preference of a rock surface to be in contact with one fluid over another.",
+    "definition_ar": "ميل سطح الصخر للتلامس مع مائع دون آخر.",
+    "formula": "Assessed by contact angle, Amott or USBM tests.",
+    "unit": "degrees",
+    "related_terms": [
+      "capillary pressure",
+      "relative permeability"
+    ],
+    "applications": "اختيار طرق الغمر والاستخلاص المعزز.",
+    "example": "A water-wet rock has a contact angle below 90°.",
+    "notes": "للعينات المعالجة قد تختلف عن حالة المكمن."
+  },
+  {
+    "id": "darcys-law",
+    "term_en": "Darcy's Law",
+    "term_ar": "قانون دارسي",
+    "category": "reservoir",
+    "definition_en": "Relationship between flow rate, permeability, viscosity and pressure gradient.",
+    "definition_ar": "علاقة تربط معدل الجريان بالنفاذية واللزوجة وتدرج الضغط.",
+    "formula": "q = k A ΔP / (μ L)",
+    "unit": "cm³/s (darcy units)",
+    "related_terms": [
+      "permeability",
+      "viscosity",
+      "pressure drop"
+    ],
+    "applications": "أساس حسابات الجريان في الوسط المسامي.",
+    "example": "Doubling viscosity halves the flow rate.",
+    "notes": "تصلح للجريان الخطي الطبقي أحادي الطور."
+  },
+  {
+    "id": "material-balance",
+    "term_en": "Material Balance",
+    "term_ar": "موازنة المادة",
+    "category": "reservoir",
+    "definition_en": "A method relating produced volumes to pressure decline using conservation of mass.",
+    "definition_ar": "طريقة تربط حجم الإنتاج بهبوط الضغط اعتماداً على حفظ الكتلة.",
+    "formula": "F = N (Eo + m Eg + Efw) + We",
+    "unit": "res bbl",
+    "related_terms": [
+      "OOIP",
+      "drive mechanism",
+      "pressure"
+    ],
+    "applications": "تقدير الكميات الأصلية وتحديد آلية الدفع.",
+    "example": "A p/z plot is a material balance for dry gas.",
+    "notes": "تحتاج بيانات ضغط وإنتاج موثوقة."
+  },
+  {
+    "id": "enhanced-oil-recovery-eor",
+    "term_en": "Enhanced Oil Recovery (EOR)",
+    "term_ar": "الاستخلاص المعزز للنفط",
+    "category": "reservoir",
+    "definition_en": "Techniques that alter rock or fluid properties to recover additional oil.",
+    "definition_ar": "تقنيات تغير خصائص المائع أو الصخر لاستخلاص نفط إضافي.",
+    "formula": "Incremental recovery = Recovery with EOR − Baseline recovery",
+    "unit": "%",
+    "related_terms": [
+      "polymer flooding",
+      "steam injection",
+      "CO2 injection"
+    ],
+    "applications": "إطالة عمر الحقول ورفع معامل الاستخلاص.",
+    "example": "Steam injection reduces heavy-oil viscosity.",
+    "notes": "تحتاج دراسات مخبرية وتجارب حقلية قبل التطبيق."
+  }
+]

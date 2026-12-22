@@ -1,0 +1,199 @@
+[
+  {
+    "id": "api-gravity",
+    "term_en": "API Gravity",
+    "term_ar": "درجة API",
+    "category": "processing",
+    "definition_en": "A petroleum industry measure of how heavy or light a liquid petroleum is relative to water.",
+    "definition_ar": "مقياس صناعي يعبّر عن خفة أو ثقل النفط السائل مقارنة بالماء؛ كلما ارتفعت درجة API كان النفط أخف.",
+    "formula": "°API = (141.5 / SG at 60°F) − 131.5",
+    "unit": "degrees API",
+    "related_terms": [
+      "Specific gravity",
+      "density",
+      "crude classification"
+    ],
+    "applications": "تصنيف النفط الخام وتقدير خصائصه التجارية والمعالجية.",
+    "example": "For SG=0.85 at 60°F, API≈34.97°.",
+    "notes": "يجب استخدام SG عند 60°F وفق التعريف القياسي."
+  },
+  {
+    "id": "separator",
+    "term_en": "Separator",
+    "term_ar": "الفاصل",
+    "category": "processing",
+    "definition_en": "A vessel used to separate produced well fluids into gas, oil and water phases.",
+    "definition_ar": "وعاء يستخدم لفصل موائع الإنتاج إلى أطوار الغاز والنفط والماء اعتماداً على اختلاف الكثافة وظروف التشغيل.",
+    "formula": "Design depends on flow rates, residence time and fluid properties.",
+    "unit": "Pressure, temperature, flow rate",
+    "related_terms": [
+      "Three-phase separator",
+      "residence time",
+      "emulsion"
+    ],
+    "applications": "تهيئة موائع الآبار للمعالجة والقياس والنقل.",
+    "example": "Separators may be two-phase or three-phase and horizontal or vertical.",
+    "notes": "التصميم الفعلي يتطلب حسابات هندسية ومعايير تصميم."
+  },
+  {
+    "id": "distillation",
+    "term_en": "Distillation",
+    "term_ar": "التقطير",
+    "category": "processing",
+    "definition_en": "A separation process based on differences in component volatility and boiling behavior.",
+    "definition_ar": "عملية فصل تعتمد على اختلاف التطاير ودرجات الغليان لفصل مكونات مزيج النفط إلى مقاطع.",
+    "formula": "Vapor-liquid equilibrium and column material/energy balances.",
+    "unit": "°C, kPa, composition",
+    "related_terms": [
+      "Fractionation",
+      "crude oil",
+      "boiling range"
+    ],
+    "applications": "فصل النفط الخام إلى مقاطع مثل النافثا والكيروسين والديزل.",
+    "example": "Atmospheric and vacuum distillation are major refinery processes.",
+    "notes": "التقطير لا يعني فصل كل مركب نقي على حدة."
+  },
+  {
+    "id": "desalting",
+    "term_en": "Desalting",
+    "term_ar": "إزالة الأملاح",
+    "category": "processing",
+    "definition_en": "Removal of salts and water from crude oil before refining.",
+    "definition_ar": "إزالة الأملاح والماء من الخام قبل تكريره.",
+    "formula": "Efficiency = (Salt in − Salt out) / Salt in × 100%",
+    "unit": "PTB",
+    "related_terms": [
+      "dehydration",
+      "electrostatic coalescer"
+    ],
+    "applications": "الحد من التآكل وترسب القشور.",
+    "example": "Wash water dissolves salts before separation.",
+    "notes": "PTB تعني رطل لكل ألف برميل."
+  },
+  {
+    "id": "dehydration",
+    "term_en": "Dehydration",
+    "term_ar": "نزع الماء",
+    "category": "processing",
+    "definition_en": "Removal of water from oil or gas streams.",
+    "definition_ar": "إزالة الماء من تيارات النفط أو الغاز.",
+    "formula": "Water removed = Inlet water − Outlet water",
+    "unit": "lb/MMscf, %",
+    "related_terms": [
+      "TEG",
+      "hydrates",
+      "molecular sieve"
+    ],
+    "applications": "منع الهيدرات والتآكل.",
+    "example": "TEG contactors are common for natural gas.",
+    "notes": "المواصفة النهائية يحددها خط النقل."
+  },
+  {
+    "id": "gas-sweetening",
+    "term_en": "Gas Sweetening",
+    "term_ar": "تحلية الغاز",
+    "category": "processing",
+    "definition_en": "Removal of acid gases H2S and CO2 from natural gas.",
+    "definition_ar": "إزالة الغازات الحمضية H2S وCO2 من الغاز الطبيعي.",
+    "formula": "Acid gas loading = mol acid gas / mol amine",
+    "unit": "ppm, mol%",
+    "related_terms": [
+      "amine",
+      "sour gas",
+      "Claus process"
+    ],
+    "applications": "مطابقة مواصفات البيع وحماية المعدات.",
+    "example": "MDEA is used for selective H2S removal.",
+    "notes": "يعالج الغاز الحمضي المنزوع في وحدة استرجاع الكبريت."
+  },
+  {
+    "id": "stabilization",
+    "term_en": "Stabilization",
+    "term_ar": "تثبيت الخام",
+    "category": "processing",
+    "definition_en": "Removal of light components to reduce crude vapour pressure.",
+    "definition_ar": "إزالة المكونات الخفيفة لخفض الضغط البخاري للخام.",
+    "formula": "Target set by Reid Vapour Pressure specification.",
+    "unit": "psi (RVP)",
+    "related_terms": [
+      "separator",
+      "RVP",
+      "condensate"
+    ],
+    "applications": "تخزين ونقل آمن.",
+    "example": "A stabilizer column strips methane to butane.",
+    "notes": "الإفراط فيه يقلل حجم السائل."
+  },
+  {
+    "id": "emulsion",
+    "term_en": "Emulsion",
+    "term_ar": "المستحلب",
+    "category": "processing",
+    "definition_en": "A dispersion of one immiscible liquid in another.",
+    "definition_ar": "انتشار قطرات سائل في سائل آخر غير ممتزج معه.",
+    "formula": "Water content = Water volume / Total volume × 100%",
+    "unit": "%",
+    "related_terms": [
+      "demulsifier",
+      "desalting",
+      "water cut"
+    ],
+    "applications": "اختيار طرق الفصل والمواد الكيميائية.",
+    "example": "Water-in-oil emulsions are common in production.",
+    "notes": "تزيد اللزوجة وتعيق الفصل."
+  },
+  {
+    "id": "natural-gas-liquids-ngl",
+    "term_en": "Natural Gas Liquids (NGL)",
+    "term_ar": "سوائل الغاز الطبيعي",
+    "category": "processing",
+    "definition_en": "Ethane and heavier components recovered from natural gas as liquids.",
+    "definition_ar": "الإيثان والمكونات الأثقل المستخلصة من الغاز في صورة سائلة.",
+    "formula": "GPM = gallons of liquid per thousand scf",
+    "unit": "GPM",
+    "related_terms": [
+      "LPG",
+      "condensate",
+      "turbo expander"
+    ],
+    "applications": "منتجات ذات قيمة للوقود والبتروكيماويات.",
+    "example": "Cryogenic plants maximize ethane recovery.",
+    "notes": "تختلف عن LNG الذي هو غاز مسال أساسه الميثان."
+  },
+  {
+    "id": "liquefied-natural-gas-lng",
+    "term_en": "Liquefied Natural Gas (LNG)",
+    "term_ar": "الغاز الطبيعي المسال",
+    "category": "processing",
+    "definition_en": "Natural gas cooled to a liquid at about −162 °C.",
+    "definition_ar": "غاز طبيعي مبرد إلى الحالة السائلة عند نحو −162 °م.",
+    "formula": "Volume reduction about 600:1",
+    "unit": "MTPA",
+    "related_terms": [
+      "liquefaction",
+      "regasification",
+      "methane"
+    ],
+    "applications": "نقل الغاز لمسافات بعيدة بالناقلات.",
+    "example": "LNG is regasified at import terminals.",
+    "notes": "يختلف عن LPG المكون من البروبان والبيوتان."
+  },
+  {
+    "id": "three-phase-separator",
+    "term_en": "Three-Phase Separator",
+    "term_ar": "فاصل ثلاثي الأطوار",
+    "category": "processing",
+    "definition_en": "A vessel separating a well stream into gas, oil and water.",
+    "definition_ar": "وعاء يفصل إنتاج البئر إلى غاز ونفط وماء.",
+    "formula": "Sized using retention time and gas velocity limits.",
+    "unit": "min, m³",
+    "related_terms": [
+      "separator",
+      "weir",
+      "retention time"
+    ],
+    "applications": "المعالجة الأولية في محطات الإنتاج.",
+    "example": "Water settles below oil by gravity.",
+    "notes": "المستحلبات والرغوة تقلل كفاءته."
+  }
+]

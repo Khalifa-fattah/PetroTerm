@@ -1,0 +1,298 @@
+[
+  {
+    "id": "rate-of-penetration-rop",
+    "term_en": "Rate of Penetration (ROP)",
+    "term_ar": "معدل الاختراق",
+    "category": "drilling",
+    "definition_en": "The speed at which the drill bit advances into the formation.",
+    "definition_ar": "سرعة تقدم لقمة الحفر داخل التكوين الصخري، ويُستخدم لتقييم أداء الحفر.",
+    "formula": "ROP = Drilled interval / Drilling time",
+    "unit": "m/h, ft/h",
+    "related_terms": [
+      "Weight on bit",
+      "rotary speed",
+      "bit",
+      "drilling fluid",
+      "UCS"
+    ],
+    "applications": "مراقبة كفاءة الحفر ومقارنة أداء الآبار والتكوينات.",
+    "example": "If 30 m are drilled in 2 h, ROP = 15 m/h.",
+    "notes": "يجب تحديد هل الزمن هو زمن الحفر الفعلي أم الزمن الكلي."
+  },
+  {
+    "id": "weight-on-bit-wob",
+    "term_en": "Weight on Bit (WOB)",
+    "term_ar": "الوزن على اللقمة",
+    "category": "drilling",
+    "definition_en": "The axial force applied to the drill bit during drilling.",
+    "definition_ar": "القوة المحورية المنقولة إلى لقمة الحفر للمساعدة في اختراق التكوين.",
+    "formula": "WOB = Hook load off-bottom − Hook load on-bottom (simplified field estimate)",
+    "unit": "kN, klbf",
+    "related_terms": [
+      "ROP",
+      "torque",
+      "bit",
+      "drillstring"
+    ],
+    "applications": "ضبط أداء اللقمة ومعدل الاختراق.",
+    "example": "A simplified estimate must account for buoyancy, drag and rig measurement conventions.",
+    "notes": "القيمة المقاسة تتأثر باحتكاك عمود الحفر وظروف البئر."
+  },
+  {
+    "id": "rotary-speed-rpm",
+    "term_en": "Rotary Speed (RPM)",
+    "term_ar": "سرعة الدوران",
+    "category": "drilling",
+    "definition_en": "The rotational speed of the drillstring or bit.",
+    "definition_ar": "عدد دورات عمود الحفر أو اللقمة في الدقيقة.",
+    "formula": "RPM = Revolutions / Time (minutes)",
+    "unit": "rev/min (rpm)",
+    "related_terms": [
+      "ROP",
+      "WOB",
+      "torque",
+      "mechanical specific energy"
+    ],
+    "applications": "ضبط معلمات الحفر وتحسين أداء اللقمة.",
+    "example": "If the string makes 120 revolutions in one minute, RPM=120.",
+    "notes": "يجب التمييز بين دوران الطاولة/المحرك ودوران اللقمة الفعلي."
+  },
+  {
+    "id": "mud-weight",
+    "term_en": "Mud Weight",
+    "term_ar": "كثافة طين الحفر",
+    "category": "drilling",
+    "definition_en": "The density of drilling fluid, commonly used to control hydrostatic pressure.",
+    "definition_ar": "كثافة مائع الحفر، وهي من أهم المتغيرات المستخدمة للتحكم في الضغط الهيدروستاتيكي داخل البئر.",
+    "formula": "P hydrostatic = 0.052 × MW × TVD (oilfield units)",
+    "unit": "ppg, kg/m³",
+    "related_terms": [
+      "Hydrostatic pressure",
+      "equivalent circulating density",
+      "well control"
+    ],
+    "applications": "موازنة ضغط التكوين وتقليل مخاطر تدفق الموائع أو فقدان الدوران.",
+    "example": "For MW=10 ppg and TVD=8000 ft, static hydrostatic pressure=4160 psi.",
+    "notes": "معادلة الحقول النفطية تستخدم TVD وليس measured depth."
+  },
+  {
+    "id": "hydrostatic-pressure",
+    "term_en": "Hydrostatic Pressure",
+    "term_ar": "الضغط الهيدروستاتيكي",
+    "category": "drilling",
+    "definition_en": "Pressure exerted by a static column of fluid due to its weight.",
+    "definition_ar": "الضغط الناتج عن وزن عمود مائع ساكن. يعتمد على كثافة المائع وارتفاع العمود والجاذبية.",
+    "formula": "P = ρ g h",
+    "unit": "Pa, kPa, psi",
+    "related_terms": [
+      "Mud weight",
+      "TVD",
+      "pore pressure",
+      "fracture pressure"
+    ],
+    "applications": "تصميم وزن طين الحفر والتحكم في ضغوط البئر.",
+    "example": "For ρ=1200 kg/m³, g=9.81 m/s² and h=1000 m, P≈11.77 MPa.",
+    "notes": "استخدم الارتفاع الرأسي الحقيقي."
+  },
+  {
+    "id": "equivalent-circulating-density-ecd",
+    "term_en": "Equivalent Circulating Density (ECD)",
+    "term_ar": "الكثافة المكافئة أثناء الدوران",
+    "category": "drilling",
+    "definition_en": "The effective circulating fluid density including annular friction pressure losses.",
+    "definition_ar": "كثافة مكافئة تأخذ في الاعتبار ضغط الاحتكاك في الفراغ الحلقي أثناء تدوير طين الحفر.",
+    "formula": "ECD = MW + Annular pressure loss / (0.052 × TVD) (oilfield units)",
+    "unit": "ppg",
+    "related_terms": [
+      "Mud weight",
+      "annular pressure loss",
+      "fracture gradient"
+    ],
+    "applications": "تقييم الضغط أثناء الدوران وتجنب تجاوز ضغط التكسير.",
+    "example": "Requires annular pressure-loss estimate and consistent oilfield units.",
+    "notes": "ليست هي كثافة الطين المقاسة في الخزانات."
+  },
+  {
+    "id": "torque",
+    "term_en": "Torque",
+    "term_ar": "عزم الدوران",
+    "category": "drilling",
+    "definition_en": "The rotational force applied to turn the drillstring or bit.",
+    "definition_ar": "مقياس تأثير القوة التي تسبب دوران عمود الحفر أو اللقمة حول محور.",
+    "formula": "T = F × r",
+    "unit": "N·m, lbf·ft",
+    "related_terms": [
+      "RPM",
+      "WOB",
+      "drag",
+      "drillstring"
+    ],
+    "applications": "مراقبة مقاومة الدوران ومشكلات الحفر.",
+    "example": "A 100 N tangential force acting at 0.5 m gives T=50 N·m.",
+    "notes": "يجب أن تكون القوة عمودية على ذراع العزم في الصيغة المبسطة."
+  },
+  {
+    "id": "kick",
+    "term_en": "Kick",
+    "term_ar": "تدفق غير مسيطر عليه إلى البئر (ركلة)",
+    "category": "drilling",
+    "definition_en": "An unintended influx of formation fluid into the wellbore when wellbore pressure is insufficient.",
+    "definition_ar": "دخول غير مقصود لموائع التكوين إلى البئر عندما يصبح ضغط البئر أقل من ضغط التكوين.",
+    "formula": "No single calculation; detect using flow, pit-volume and pressure indicators.",
+    "unit": "Operational event",
+    "related_terms": [
+      "Well control",
+      "BOP",
+      "shut-in",
+      "pore pressure"
+    ],
+    "applications": "التعرف المبكر على فقدان السيطرة على ضغط البئر والاستجابة وفق إجراءات التحكم المعتمدة.",
+    "example": "A kick is identified through operational indicators and handled using the approved well-control procedure.",
+    "notes": "يتطلب التعامل معه تدريباً وإجراءات معتمدة؛ لا تعتمد على مثال تعليمي ميداني."
+  },
+  {
+    "id": "drill-bit",
+    "term_en": "Drill Bit",
+    "term_ar": "لقمة الحفر",
+    "category": "drilling",
+    "definition_en": "The cutting tool at the bottom of the drillstring that breaks the rock.",
+    "definition_ar": "أداة القطع في أسفل عمود الحفر التي تفتت الصخر.",
+    "formula": "Selected using IADC classification and offset-well performance.",
+    "unit": "in, mm",
+    "related_terms": [
+      "ROP",
+      "WOB",
+      "PDC bit",
+      "roller cone"
+    ],
+    "applications": "اختيار اللقمة المناسبة لكل تكوين.",
+    "example": "PDC bits are often used in shale sections.",
+    "notes": "يؤثر تآكل اللقمة مباشرة على معدل الاختراق."
+  },
+  {
+    "id": "bottom-hole-assembly-bha",
+    "term_en": "Bottom Hole Assembly (BHA)",
+    "term_ar": "مجموعة قاع البئر",
+    "category": "drilling",
+    "definition_en": "The lower part of the drillstring including bit, collars, stabilizers and tools.",
+    "definition_ar": "الجزء السفلي من عمود الحفر ويشمل اللقمة وأطواق الحفر والمثبتات وأدوات القياس.",
+    "formula": "BHA weight is designed to supply WOB with a safety margin.",
+    "unit": "m, kg",
+    "related_terms": [
+      "drill collar",
+      "stabilizer",
+      "MWD"
+    ],
+    "applications": "التحكم في مسار البئر وتوفير الوزن على اللقمة.",
+    "example": "A steerable BHA may include a downhole motor and MWD.",
+    "notes": "تصميمها يؤثر على الاهتزازات واتجاه البئر."
+  },
+  {
+    "id": "casing",
+    "term_en": "Casing",
+    "term_ar": "أنابيب التغليف",
+    "category": "drilling",
+    "definition_en": "Steel pipe run into the wellbore and usually cemented in place.",
+    "definition_ar": "أنابيب فولاذية تُنزل في البئر وتُثبت بالإسمنت غالباً.",
+    "formula": "Designed for burst, collapse and tensile loads.",
+    "unit": "in, lb/ft",
+    "related_terms": [
+      "cementing",
+      "casing shoe",
+      "tubing"
+    ],
+    "applications": "دعم جدار البئر وعزل الطبقات وحماية المياه الجوفية.",
+    "example": "Wells typically use conductor, surface, intermediate and production casing.",
+    "notes": "يعتمد عدد المقاطع على الضغوط والتكوينات."
+  },
+  {
+    "id": "primary-cementing",
+    "term_en": "Primary Cementing",
+    "term_ar": "الإسمنتة الأولية",
+    "category": "drilling",
+    "definition_en": "Placement of cement in the annulus between casing and formation.",
+    "definition_ar": "ضخ الإسمنت في الفراغ الحلقي بين التغليف والتكوين.",
+    "formula": "Slurry volume = Annular volume + Excess",
+    "unit": "m³, bbl",
+    "related_terms": [
+      "casing",
+      "zonal isolation",
+      "cement bond log"
+    ],
+    "applications": "تحقيق العزل الطبقي وتثبيت التغليف.",
+    "example": "A cement bond log helps evaluate the job.",
+    "notes": "سوء الإسمنتة قد يسبب هجرة الغاز خلف التغليف."
+  },
+  {
+    "id": "blowout-preventer-bop",
+    "term_en": "Blowout Preventer (BOP)",
+    "term_ar": "مانع الانفجار",
+    "category": "drilling",
+    "definition_en": "A stack of valves used to seal the well and control formation pressure.",
+    "definition_ar": "مجموعة صمامات ضخمة تغلق البئر للتحكم في ضغط التكوين.",
+    "formula": "Pressure rating must exceed maximum anticipated surface pressure.",
+    "unit": "psi",
+    "related_terms": [
+      "kick",
+      "well control",
+      "choke"
+    ],
+    "applications": "حاجز أساسي ثانوي ضد الانفجار.",
+    "example": "Annular and ram preventers form a typical stack.",
+    "notes": "يجب اختباره دورياً وفق الإجراءات المعتمدة."
+  },
+  {
+    "id": "directional-drilling",
+    "term_en": "Directional Drilling",
+    "term_ar": "الحفر الموجّه",
+    "category": "drilling",
+    "definition_en": "Intentional deviation of a wellbore along a planned trajectory.",
+    "definition_ar": "توجيه مسار البئر عمداً وفق تصميم محدد للوصول إلى هدف تحت الأرض.",
+    "formula": "Trajectory computed by the minimum curvature method.",
+    "unit": "degrees, deg/30m",
+    "related_terms": [
+      "inclination",
+      "azimuth",
+      "horizontal well"
+    ],
+    "applications": "الوصول لأهداف بعيدة وزيادة التلامس مع المكمن.",
+    "example": "Several wells can be drilled from one pad.",
+    "notes": "تجب مراقبة شدة الانحناء (DLS)."
+  },
+  {
+    "id": "stuck-pipe",
+    "term_en": "Stuck Pipe",
+    "term_ar": "التصاق أنابيب الحفر",
+    "category": "drilling",
+    "definition_en": "A condition where the drillstring cannot be moved or rotated freely.",
+    "definition_ar": "حالة يتعذر فيها تحريك أو تدوير عمود الحفر بحرية.",
+    "formula": "Differential sticking force ≈ ΔP × contact area × friction factor",
+    "unit": "klbf",
+    "related_terms": [
+      "differential sticking",
+      "jarring",
+      "hole cleaning"
+    ],
+    "applications": "تخطيط الوقاية وتقليل الزمن الضائع.",
+    "example": "Differential sticking often occurs across permeable sands.",
+    "notes": "من أهم مسببات الزمن غير المنتج."
+  },
+  {
+    "id": "lost-circulation",
+    "term_en": "Lost Circulation",
+    "term_ar": "فقدان دوران الطين",
+    "category": "drilling",
+    "definition_en": "Partial or total loss of drilling fluid into the formation.",
+    "definition_ar": "تسرب مائع الحفر جزئياً أو كلياً إلى التكوين.",
+    "formula": "Loss rate = Volume lost / Time",
+    "unit": "bbl/h",
+    "related_terms": [
+      "LCM",
+      "fracture gradient",
+      "ECD"
+    ],
+    "applications": "مراقبة سلامة البئر واختيار مواد سد الفقدان.",
+    "example": "Fractured carbonates are prone to severe losses.",
+    "notes": "قد يؤدي إلى انخفاض الضغط الهيدروستاتيكي وحدوث دفعة غازية."
+  }
+]

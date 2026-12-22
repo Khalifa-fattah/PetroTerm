@@ -1,0 +1,199 @@
+[
+  {
+    "id": "h2s-hydrogen-sulfide",
+    "term_en": "H2S (Hydrogen Sulfide)",
+    "term_ar": "كبريتيد الهيدروجين",
+    "category": "hse",
+    "definition_en": "A toxic, flammable gas that may occur in oil and gas operations.",
+    "definition_ar": "غاز سام وقابل للاشتعال قد يوجد في عمليات النفط والغاز. التعرض له يمثل خطراً جسيماً ويستلزم أنظمة كشف واستجابة معتمدة.",
+    "formula": "Exposure limits and response actions must follow applicable regulations and site procedures.",
+    "unit": "ppm",
+    "related_terms": [
+      "H2S detector",
+      "sour service",
+      "respiratory protection",
+      "emergency response"
+    ],
+    "applications": "إدارة مخاطر الغاز الحامضي وحماية العاملين والمنشآت.",
+    "example": "Use approved detectors, training and site-specific emergency plans; never rely on smell.",
+    "notes": "حاسة الشم ليست وسيلة كشف آمنة؛ قد يحدث فقدان لحاسة الشم عند التعرض."
+  },
+  {
+    "id": "personal-protective-equipment-ppe",
+    "term_en": "Personal Protective Equipment (PPE)",
+    "term_ar": "معدات الوقاية الشخصية",
+    "category": "hse",
+    "definition_en": "Equipment worn to reduce exposure to workplace hazards.",
+    "definition_ar": "معدات يرتديها العامل لتقليل التعرض للمخاطر، مثل الخوذة والنظارات والقفازات وأحذية السلامة.",
+    "formula": "Selection follows hazard assessment and applicable standards.",
+    "unit": "Item-specific",
+    "related_terms": [
+      "Hazard assessment",
+      "hierarchy of controls",
+      "HSE"
+    ],
+    "applications": "تقليل مخاطر الإصابات في مواقع العمل.",
+    "example": "PPE is the last line of defense and does not replace engineering or administrative controls.",
+    "notes": "يجب اختيار المعدات وفق تقييم المخاطر وطبيعة المهمة."
+  },
+  {
+    "id": "permit-to-work-ptw",
+    "term_en": "Permit to Work (PTW)",
+    "term_ar": "تصريح العمل",
+    "category": "hse",
+    "definition_en": "A formal documented system authorizing specified work under defined controls and conditions.",
+    "definition_ar": "نظام رسمي موثق يجيز تنفيذ مهمة محددة بعد تحديد المخاطر والضوابط وشروط العزل والتنسيق.",
+    "formula": "No universal formula; governed by site procedure.",
+    "unit": "Document / authorization",
+    "related_terms": [
+      "JSA",
+      "LOTO",
+      "confined space",
+      "hot work"
+    ],
+    "applications": "التحكم في الأعمال عالية الخطورة وضمان التنسيق قبل التنفيذ.",
+    "example": "A permit is valid only for its defined scope, location, time and controls.",
+    "notes": "التصريح لا يلغي مسؤولية العامل أو المشرف عن السلامة."
+  },
+  {
+    "id": "lockout-tagout-loto",
+    "term_en": "Lockout/Tagout (LOTO)",
+    "term_ar": "العزل والإقفال ووضع البطاقات",
+    "category": "hse",
+    "definition_en": "Procedure to isolate and lock hazardous energy before work.",
+    "definition_ar": "إجراء لعزل مصادر الطاقة الخطرة وإقفالها قبل العمل.",
+    "formula": "Verify zero energy state before starting work.",
+    "unit": "Procedure",
+    "related_terms": [
+      "isolation",
+      "PTW"
+    ],
+    "applications": "حماية عمال الصيانة.",
+    "example": "Each worker applies a personal lock.",
+    "notes": "التأكد من العزل خطوة لا يُستغنى عنها."
+  },
+  {
+    "id": "job-safety-analysis-jsa",
+    "term_en": "Job Safety Analysis (JSA)",
+    "term_ar": "تحليل سلامة العمل",
+    "category": "hse",
+    "definition_en": "Breaking a task into steps to identify hazards and controls.",
+    "definition_ar": "تقسيم المهمة إلى خطوات لتحديد مخاطرها وضوابطها.",
+    "formula": "Risk = Likelihood × Severity",
+    "unit": "Risk matrix rank",
+    "related_terms": [
+      "PTW",
+      "toolbox talk",
+      "hazard"
+    ],
+    "applications": "التخطيط الآمن للمهام.",
+    "example": "Review the JSA with the crew before the job.",
+    "notes": "يُحدّث عند تغير الظروف."
+  },
+  {
+    "id": "hazop",
+    "term_en": "HAZOP",
+    "term_ar": "دراسة المخاطر وقابلية التشغيل",
+    "category": "hse",
+    "definition_en": "A structured team review of process deviations using guide words.",
+    "definition_ar": "مراجعة جماعية منهجية لانحرافات العملية باستخدام كلمات دليلية.",
+    "formula": "Deviation = Guide word + Parameter",
+    "unit": "Action items",
+    "related_terms": [
+      "process safety",
+      "LOPA",
+      "P&ID"
+    ],
+    "applications": "كشف مخاطر التصميم والتشغيل.",
+    "example": "\"No flow\" is a typical deviation.",
+    "notes": "يتطلب فريقاً متعدد التخصصات."
+  },
+  {
+    "id": "confined-space",
+    "term_en": "Confined Space",
+    "term_ar": "الأماكن المحصورة",
+    "category": "hse",
+    "definition_en": "An enclosed area with limited entry that may contain serious hazards.",
+    "definition_ar": "حيز مغلق محدود المداخل قد يحتوي مخاطر جسيمة.",
+    "formula": "Test oxygen, flammability and toxicity before entry.",
+    "unit": "% O2, % LEL, ppm",
+    "related_terms": [
+      "PTW",
+      "gas testing",
+      "rescue plan"
+    ],
+    "applications": "تنظيف وفحص الخزانات والأوعية.",
+    "example": "Entry requires an attendant outside.",
+    "notes": "لا تدخل للإنقاذ دون تدريب ومعدات."
+  },
+  {
+    "id": "lower-explosive-limit-lel",
+    "term_en": "Lower Explosive Limit (LEL)",
+    "term_ar": "حد الانفجار الأدنى",
+    "category": "hse",
+    "definition_en": "Lowest gas concentration in air that can ignite.",
+    "definition_ar": "أقل تركيز للغاز في الهواء يمكن أن يشتعل.",
+    "formula": "%LEL = Gas concentration / LEL concentration × 100",
+    "unit": "%vol, %LEL",
+    "related_terms": [
+      "UEL",
+      "gas detector",
+      "hot work"
+    ],
+    "applications": "مراقبة الأجواء القابلة للاشتعال.",
+    "example": "Methane LEL is about 5% by volume.",
+    "notes": "قراءة 100% LEL لا تعني 100% غاز."
+  },
+  {
+    "id": "simultaneous-operations-simops",
+    "term_en": "Simultaneous Operations (SIMOPS)",
+    "term_ar": "العمليات المتزامنة",
+    "category": "hse",
+    "definition_en": "Two or more activities performed at the same location and time that may interact.",
+    "definition_ar": "نشاطان أو أكثر في الموقع نفسه والوقت نفسه قد يؤثر أحدهما على الآخر.",
+    "formula": "Managed through a SIMOPS matrix.",
+    "unit": "Matrix",
+    "related_terms": [
+      "PTW",
+      "coordination"
+    ],
+    "applications": "منع التعارض الخطر بين الأعمال.",
+    "example": "Drilling while producing on one platform.",
+    "notes": "تحتاج جهة تنسيق واضحة."
+  },
+  {
+    "id": "process-safety",
+    "term_en": "Process Safety",
+    "term_ar": "سلامة العمليات",
+    "category": "hse",
+    "definition_en": "Prevention of releases, fires and explosions of hazardous materials.",
+    "definition_ar": "منع تسرب المواد الخطرة والحرائق والانفجارات.",
+    "formula": "Barrier performance tracked by leading and lagging indicators.",
+    "unit": "Events per period",
+    "related_terms": [
+      "HAZOP",
+      "barrier",
+      "LOPA"
+    ],
+    "applications": "حماية الأرواح والمنشآت والبيئة.",
+    "example": "Relief valves are a protective barrier.",
+    "notes": "تختلف عن السلامة المهنية الفردية."
+  },
+  {
+    "id": "total-recordable-incident-rate-trir",
+    "term_en": "Total Recordable Incident Rate (TRIR)",
+    "term_ar": "معدل الحوادث المسجلة",
+    "category": "hse",
+    "definition_en": "Number of recordable injuries normalized by hours worked.",
+    "definition_ar": "عدد الإصابات المسجلة منسوباً إلى ساعات العمل.",
+    "formula": "TRIR = Recordable cases × 200000 / Hours worked",
+    "unit": "cases per 200000 h",
+    "related_terms": [
+      "LTI",
+      "safety indicator"
+    ],
+    "applications": "قياس أداء السلامة.",
+    "example": "2 cases in 400000 hours gives TRIR = 1.0.",
+    "notes": "انخفاضه لا يضمن سلامة العمليات."
+  }
+]

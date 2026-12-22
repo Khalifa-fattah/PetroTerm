@@ -1,0 +1,215 @@
+[
+  {
+    "id": "well-completion",
+    "term_en": "Well Completion",
+    "term_ar": "إكمال البئر",
+    "category": "completion",
+    "definition_en": "Preparing a drilled well for safe production or injection.",
+    "definition_ar": "تجهيز البئر بعد الحفر للإنتاج أو الحقن بأمان.",
+    "formula": "Design follows reservoir, fluid and mechanical requirements.",
+    "unit": "Design",
+    "related_terms": [
+      "tubing",
+      "packer",
+      "perforation"
+    ],
+    "applications": "ربط المكمن بالسطح.",
+    "example": "Options include open-hole and cased-hole completions.",
+    "notes": "يؤثر على الإنتاج طوال عمر البئر."
+  },
+  {
+    "id": "perforation",
+    "term_en": "Perforation",
+    "term_ar": "التثقيب",
+    "category": "completion",
+    "definition_en": "Creating holes through casing and cement into the formation.",
+    "definition_ar": "إحداث ثقوب عبر التغليف والإسمنت إلى التكوين.",
+    "formula": "Shot density = Number of shots / Perforated length",
+    "unit": "shots/ft",
+    "related_terms": [
+      "shaped charge",
+      "skin",
+      "casing"
+    ],
+    "applications": "فتح الاتصال بالمكمن.",
+    "example": "6 shots/ft is a common density.",
+    "notes": "التعامل مع المتفجرات للمختصين المرخصين فقط."
+  },
+  {
+    "id": "production-tubing",
+    "term_en": "Production Tubing",
+    "term_ar": "أنابيب الإنتاج",
+    "category": "completion",
+    "definition_en": "The pipe inside casing through which fluids are produced.",
+    "definition_ar": "الأنابيب داخل التغليف التي تنتقل عبرها الموائع إلى السطح.",
+    "formula": "Size selected by nodal analysis.",
+    "unit": "in",
+    "related_terms": [
+      "casing",
+      "packer",
+      "nodal analysis"
+    ],
+    "applications": "نقل الإنتاج وحماية التغليف.",
+    "example": "Tubing can be replaced during a workover.",
+    "notes": "الحجم غير المناسب يقلل الإنتاج."
+  },
+  {
+    "id": "packer",
+    "term_en": "Packer",
+    "term_ar": "الحاشر",
+    "category": "completion",
+    "definition_en": "A device sealing the annulus between tubing and casing.",
+    "definition_ar": "أداة تعزل الفراغ الحلقي بين الأنابيب والتغليف.",
+    "formula": "Selected by pressure and temperature rating.",
+    "unit": "psi, °F",
+    "related_terms": [
+      "tubing",
+      "annulus",
+      "zonal isolation"
+    ],
+    "applications": "عزل الطبقات وحماية التغليف.",
+    "example": "Packers can be permanent or retrievable.",
+    "notes": "فشله يظهر كضغط غير طبيعي في الحلقة."
+  },
+  {
+    "id": "christmas-tree",
+    "term_en": "Christmas Tree",
+    "term_ar": "شجرة عيد الميلاد (صمامات رأس البئر)",
+    "category": "completion",
+    "definition_en": "An assembly of valves and fittings on top of a completed well.",
+    "definition_ar": "مجموعة صمامات ووصلات أعلى البئر المكتملة.",
+    "formula": "Pressure rating per API 6A.",
+    "unit": "psi",
+    "related_terms": [
+      "wellhead",
+      "choke",
+      "master valve"
+    ],
+    "applications": "التحكم في إنتاج البئر وإغلاقها.",
+    "example": "Includes master, wing and swab valves.",
+    "notes": "تختلف عن مانع الانفجار المستخدم أثناء الحفر."
+  },
+  {
+    "id": "hydraulic-fracturing",
+    "term_en": "Hydraulic Fracturing",
+    "term_ar": "التكسير الهيدروليكي",
+    "category": "completion",
+    "definition_en": "Pumping fluid at high pressure to fracture rock and place proppant.",
+    "definition_ar": "ضخ مائع بضغط عالٍ لتشقيق الصخر ووضع مواد داعمة.",
+    "formula": "FCD = kf × wf / (k × xf)",
+    "unit": "dimensionless",
+    "related_terms": [
+      "proppant",
+      "fracture gradient",
+      "stimulation"
+    ],
+    "applications": "تحفيز المكامن قليلة النفاذية.",
+    "example": "Shale wells use multistage fracturing.",
+    "notes": "يتطلب إدارة للمياه والمراقبة البيئية."
+  },
+  {
+    "id": "proppant",
+    "term_en": "Proppant",
+    "term_ar": "المادة الداعمة للشقوق",
+    "category": "completion",
+    "definition_en": "Solid particles that keep fractures open.",
+    "definition_ar": "حبيبات صلبة تبقي الشقوق مفتوحة.",
+    "formula": "Selected by closure stress and conductivity.",
+    "unit": "mesh",
+    "related_terms": [
+      "hydraulic fracturing",
+      "conductivity"
+    ],
+    "applications": "الحفاظ على توصيلية الشق.",
+    "example": "20/40 mesh sand is widely used.",
+    "notes": "قد تتكسر تحت الإجهاد العالي."
+  },
+  {
+    "id": "acidizing",
+    "term_en": "Acidizing",
+    "term_ar": "التحميض",
+    "category": "completion",
+    "definition_en": "Injecting acid to dissolve damage or rock and improve flow.",
+    "definition_ar": "حقن حمض لإذابة الضرر أو أجزاء من الصخر لتحسين الجريان.",
+    "formula": "CaCO3 + 2HCl → CaCl2 + H2O + CO2",
+    "unit": "bbl, % acid",
+    "related_terms": [
+      "skin",
+      "stimulation",
+      "inhibitor"
+    ],
+    "applications": "تحفيز الآبار خاصة الكربونية.",
+    "example": "HCl is common in limestone.",
+    "notes": "يحتاج مانع تآكل واحتياطات سلامة صارمة."
+  },
+  {
+    "id": "sand-control",
+    "term_en": "Sand Control",
+    "term_ar": "التحكم في الرمال",
+    "category": "completion",
+    "definition_en": "Methods that prevent formation sand from entering the well.",
+    "definition_ar": "طرق تمنع دخول رمال التكوين إلى البئر.",
+    "formula": "Screen size based on grain size distribution.",
+    "unit": "microns",
+    "related_terms": [
+      "gravel pack",
+      "screen"
+    ],
+    "applications": "حماية المعدات من التآكل.",
+    "example": "Gravel packing is used in unconsolidated sands.",
+    "notes": "قد يزيد معامل الضرر."
+  },
+  {
+    "id": "workover",
+    "term_en": "Workover",
+    "term_ar": "صيانة البئر الرئيسية",
+    "category": "completion",
+    "definition_en": "Major intervention to restore or improve well performance.",
+    "definition_ar": "تدخل رئيسي لاستعادة أداء البئر أو تحسينه.",
+    "formula": "Justified by incremental value versus cost.",
+    "unit": "days, USD",
+    "related_terms": [
+      "tubing",
+      "rig",
+      "intervention"
+    ],
+    "applications": "استبدال المعدات وعزل المياه.",
+    "example": "Replacing a failed ESP may require a workover.",
+    "notes": "تتطلب خطة للتحكم في البئر."
+  },
+  {
+    "id": "coiled-tubing",
+    "term_en": "Coiled Tubing",
+    "term_ar": "الأنابيب الملفوفة",
+    "category": "completion",
+    "definition_en": "A continuous steel tube spooled on a reel and run into wells.",
+    "definition_ar": "أنبوب فولاذي متصل ملفوف على بكرة يُنزل في البئر.",
+    "formula": "Fatigue life tracked per bending cycle.",
+    "unit": "in",
+    "related_terms": [
+      "intervention",
+      "nitrogen lifting"
+    ],
+    "applications": "التنظيف والتحميض دون قتل البئر.",
+    "example": "Used to wash sand fill.",
+    "notes": "الإجهاد المتكرر يحد من عمره."
+  },
+  {
+    "id": "wireline",
+    "term_en": "Wireline",
+    "term_ar": "السلك",
+    "category": "completion",
+    "definition_en": "Cable used to lower tools into a well for measurement or mechanical jobs.",
+    "definition_ar": "سلك يُستخدم لإنزال أدوات القياس أو الأدوات الميكانيكية في البئر.",
+    "formula": "Depth corrected for cable stretch.",
+    "unit": "m, ft",
+    "related_terms": [
+      "logging",
+      "slickline",
+      "perforation"
+    ],
+    "applications": "تسجيل الآبار والتثقيب والصيانة.",
+    "example": "Slickline has no electrical conductor.",
+    "notes": "التحكم بالضغط ضروري في الآبار الحية."
+  }
+]

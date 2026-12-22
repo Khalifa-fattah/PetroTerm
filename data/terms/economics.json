@@ -1,0 +1,211 @@
+[
+  {
+    "id": "capital-expenditure-capex",
+    "term_en": "Capital Expenditure (CAPEX)",
+    "term_ar": "النفقات الرأسمالية",
+    "category": "economics",
+    "definition_en": "Money spent to acquire or build long-term assets.",
+    "definition_ar": "الأموال المنفقة لإنشاء أو شراء أصول طويلة الأجل.",
+    "formula": "Total CAPEX = Drilling + Facilities + Other capital",
+    "unit": "USD",
+    "related_terms": [
+      "OPEX",
+      "NPV"
+    ],
+    "applications": "تقدير كلفة تطوير الحقول.",
+    "example": "Wells and pipelines are capital items.",
+    "notes": "تُنفق غالباً قبل بدء الإيرادات."
+  },
+  {
+    "id": "operating-expenditure-opex",
+    "term_en": "Operating Expenditure (OPEX)",
+    "term_ar": "النفقات التشغيلية",
+    "category": "economics",
+    "definition_en": "Recurring costs of running and maintaining operations.",
+    "definition_ar": "التكاليف المتكررة للتشغيل والصيانة.",
+    "formula": "Unit OPEX = OPEX / Produced barrels",
+    "unit": "USD/boe",
+    "related_terms": [
+      "CAPEX",
+      "lifting cost"
+    ],
+    "applications": "إدارة ربحية الإنتاج.",
+    "example": "Power and chemicals are typical items.",
+    "notes": "ارتفاعها يقرب الحد الاقتصادي."
+  },
+  {
+    "id": "net-present-value-npv",
+    "term_en": "Net Present Value (NPV)",
+    "term_ar": "صافي القيمة الحالية",
+    "category": "economics",
+    "definition_en": "Present value of future cash flows minus investment.",
+    "definition_ar": "القيمة الحالية للتدفقات النقدية المستقبلية ناقص الاستثمار.",
+    "formula": "NPV = Σ CFt / (1 + r)^t",
+    "unit": "USD",
+    "related_terms": [
+      "IRR",
+      "discount rate",
+      "cash flow"
+    ],
+    "applications": "قرار قبول المشاريع.",
+    "example": "Positive NPV adds value at the chosen rate.",
+    "notes": "حساس لسعر النفط ومعدل الخصم."
+  },
+  {
+    "id": "internal-rate-of-return-irr",
+    "term_en": "Internal Rate of Return (IRR)",
+    "term_ar": "معدل العائد الداخلي",
+    "category": "economics",
+    "definition_en": "Discount rate that makes NPV equal to zero.",
+    "definition_ar": "معدل الخصم الذي يجعل صافي القيمة الحالية صفراً.",
+    "formula": "0 = Σ CFt / (1 + IRR)^t",
+    "unit": "%",
+    "related_terms": [
+      "NPV",
+      "hurdle rate"
+    ],
+    "applications": "مقارنة جاذبية المشاريع.",
+    "example": "Compared with the company's minimum rate.",
+    "notes": "قد توجد أكثر من قيمة مع تدفقات متبدلة الإشارة."
+  },
+  {
+    "id": "payback-period",
+    "term_en": "Payback Period",
+    "term_ar": "فترة الاسترداد",
+    "category": "economics",
+    "definition_en": "Time required to recover the initial investment from cash flows.",
+    "definition_ar": "الزمن اللازم لاسترداد الاستثمار من التدفقات النقدية.",
+    "formula": "Payback = Investment / Annual cash flow (if constant)",
+    "unit": "years",
+    "related_terms": [
+      "cash flow",
+      "NPV"
+    ],
+    "applications": "قياس سرعة استرداد رأس المال.",
+    "example": "100 M recovered at 25 M per year takes 4 years.",
+    "notes": "يتجاهل ما بعد الاسترداد."
+  },
+  {
+    "id": "proved-reserves-1p",
+    "term_en": "Proved Reserves (1P)",
+    "term_ar": "الاحتياطيات المؤكدة",
+    "category": "economics",
+    "definition_en": "Quantities estimated with reasonable certainty to be commercially recoverable.",
+    "definition_ar": "كميات يقدر بيقين معقول إمكانية استخلاصها تجارياً.",
+    "formula": "1P = Proved; 2P = Proved + Probable; 3P = 2P + Possible",
+    "unit": "MMbbl, Tcf",
+    "related_terms": [
+      "resources",
+      "PRMS",
+      "recovery factor"
+    ],
+    "applications": "التقارير المالية والتخطيط.",
+    "example": "Probabilistic 1P corresponds to P90.",
+    "notes": "تتغير مع السعر والتقنية."
+  },
+  {
+    "id": "economic-limit",
+    "term_en": "Economic Limit",
+    "term_ar": "الحد الاقتصادي",
+    "category": "economics",
+    "definition_en": "Production rate at which revenue just covers operating costs.",
+    "definition_ar": "معدل الإنتاج الذي تتساوى عنده الإيرادات مع تكاليف التشغيل.",
+    "formula": "q = Fixed cost / (Net price − Variable cost)",
+    "unit": "bbl/d",
+    "related_terms": [
+      "OPEX",
+      "decline curve",
+      "abandonment"
+    ],
+    "applications": "تحديد موعد إيقاف البئر.",
+    "example": "Higher oil price lowers the limit rate.",
+    "notes": "يجب خصم الإتاوات والضرائب من السعر."
+  },
+  {
+    "id": "production-sharing-agreement-psa",
+    "term_en": "Production Sharing Agreement (PSA)",
+    "term_ar": "اتفاقية تقاسم الإنتاج",
+    "category": "economics",
+    "definition_en": "A contract where state and contractor share production after cost recovery.",
+    "definition_ar": "عقد تتقاسم فيه الدولة والمقاول الإنتاج بعد استرداد التكاليف.",
+    "formula": "Profit oil = Production − Royalty oil − Cost oil",
+    "unit": "bbl, %",
+    "related_terms": [
+      "cost oil",
+      "profit oil",
+      "royalty"
+    ],
+    "applications": "تنظيم الاستثمار النفطي.",
+    "example": "The contractor usually bears exploration risk.",
+    "notes": "الشروط تختلف من عقد لآخر."
+  },
+  {
+    "id": "cost-oil",
+    "term_en": "Cost Oil",
+    "term_ar": "نفط التكلفة",
+    "category": "economics",
+    "definition_en": "Share of production allocated to recover the contractor's costs.",
+    "definition_ar": "حصة من الإنتاج مخصصة لاسترداد تكاليف المقاول.",
+    "formula": "Cost oil ≤ Cost recovery ceiling × Production",
+    "unit": "bbl",
+    "related_terms": [
+      "PSA",
+      "profit oil"
+    ],
+    "applications": "استرداد الاستثمار.",
+    "example": "Unrecovered costs are usually carried forward.",
+    "notes": "السقف يحدده العقد."
+  },
+  {
+    "id": "royalty",
+    "term_en": "Royalty",
+    "term_ar": "الإتاوة",
+    "category": "economics",
+    "definition_en": "A share of production or revenue paid to the resource owner.",
+    "definition_ar": "حصة من الإنتاج أو الإيراد تدفع لمالك المورد.",
+    "formula": "Royalty = Gross value × Royalty rate",
+    "unit": "%, USD",
+    "related_terms": [
+      "PSA",
+      "tax"
+    ],
+    "applications": "تحصيل إيرادات الدولة.",
+    "example": "10% of 1000 bbl equals 100 bbl.",
+    "notes": "تستحق غالباً بغض النظر عن الربح."
+  },
+  {
+    "id": "upstream-midstream-and-downstream",
+    "term_en": "Upstream, Midstream and Downstream",
+    "term_ar": "قطاعات المنبع والوسط والمصب",
+    "category": "economics",
+    "definition_en": "The main segments of the petroleum value chain.",
+    "definition_ar": "القطاعات الرئيسية لسلسلة القيمة النفطية.",
+    "formula": "No universal formula.",
+    "unit": "Sector",
+    "related_terms": [
+      "exploration",
+      "transport",
+      "refining"
+    ],
+    "applications": "تصنيف الأنشطة والشركات.",
+    "example": "Refining is downstream; drilling is upstream.",
+    "notes": "حدود قطاع الوسط تختلف بين المصادر."
+  },
+  {
+    "id": "barrel-of-oil-equivalent-boe",
+    "term_en": "Barrel of Oil Equivalent (BOE)",
+    "term_ar": "برميل النفط المكافئ",
+    "category": "economics",
+    "definition_en": "A unit converting gas volumes into oil-energy equivalents.",
+    "definition_ar": "وحدة تحول حجم الغاز إلى ما يكافئه طاقة من النفط.",
+    "formula": "BOE = Oil bbl + Gas Mcf / 6",
+    "unit": "boe",
+    "related_terms": [
+      "reserves",
+      "gas"
+    ],
+    "applications": "جمع إنتاج النفط والغاز.",
+    "example": "6 Mcf is commonly taken as 1 boe.",
+    "notes": "التكافؤ طاقي تقريبي وليس سعرياً."
+  }
+]

@@ -1,0 +1,139 @@
+[
+  {
+    "id": "drill-stem-test-dst",
+    "term_en": "Drill Stem Test (DST)",
+    "term_ar": "اختبار عمود الحفر",
+    "category": "well-testing",
+    "definition_en": "A temporary test using drillstring tools to flow and shut in a zone.",
+    "definition_ar": "اختبار مؤقت بأدوات على عمود الحفر لإنتاج طبقة وإغلاقها.",
+    "formula": "Analysis of flow and buildup periods.",
+    "unit": "psi, STB/d",
+    "related_terms": [
+      "buildup test",
+      "sampling"
+    ],
+    "applications": "تقييم الطبقة قبل الإكمال.",
+    "example": "Provides fluid samples and pressure.",
+    "notes": "مدته القصيرة تحد من نطاق الاستقصاء."
+  },
+  {
+    "id": "pressure-buildup-test",
+    "term_en": "Pressure Buildup Test",
+    "term_ar": "اختبار تراكم الضغط",
+    "category": "well-testing",
+    "definition_en": "Recording pressure after shutting in a producing well.",
+    "definition_ar": "تسجيل ارتفاع الضغط بعد إغلاق بئر منتجة.",
+    "formula": "Horner: Pws vs log((tp + Δt)/Δt)",
+    "unit": "psi",
+    "related_terms": [
+      "Horner plot",
+      "skin",
+      "permeability"
+    ],
+    "applications": "تقدير النفاذية ومعامل الضرر وضغط المكمن.",
+    "example": "The straight-line slope gives kh.",
+    "notes": "يؤثر تخزين البئر على البيانات المبكرة."
+  },
+  {
+    "id": "pressure-drawdown-test",
+    "term_en": "Pressure Drawdown Test",
+    "term_ar": "اختبار هبوط الضغط",
+    "category": "well-testing",
+    "definition_en": "Recording flowing pressure while producing at a controlled rate.",
+    "definition_ar": "تسجيل ضغط الجريان أثناء الإنتاج بمعدل مضبوط.",
+    "formula": "m = 162.6 q μ B / (k h)",
+    "unit": "psi/cycle",
+    "related_terms": [
+      "skin",
+      "permeability"
+    ],
+    "applications": "تقدير خصائص المكمن.",
+    "example": "Field units are used for the 162.6 constant.",
+    "notes": "يصعب الحفاظ على معدل ثابت."
+  },
+  {
+    "id": "interference-test",
+    "term_en": "Interference Test",
+    "term_ar": "اختبار التداخل",
+    "category": "well-testing",
+    "definition_en": "Observing pressure response in one well caused by rate changes in another.",
+    "definition_ar": "رصد استجابة الضغط في بئر نتيجة تغيير معدل بئر أخرى.",
+    "formula": "Analyzed with the line-source solution.",
+    "unit": "psi",
+    "related_terms": [
+      "pulse test",
+      "connectivity"
+    ],
+    "applications": "إثبات الاتصال بين الآبار.",
+    "example": "A response confirms communication.",
+    "notes": "يحتاج مقاييس ضغط حساسة."
+  },
+  {
+    "id": "wellbore-storage",
+    "term_en": "Wellbore Storage",
+    "term_ar": "تخزين البئر",
+    "category": "well-testing",
+    "definition_en": "Early pressure behaviour dominated by fluid expansion or compression in the well.",
+    "definition_ar": "سلوك ضغط مبكر يسيطر عليه تمدد أو انضغاط المائع داخل البئر.",
+    "formula": "C = ΔV / ΔP",
+    "unit": "bbl/psi",
+    "related_terms": [
+      "log-log plot",
+      "buildup"
+    ],
+    "applications": "تمييز البيانات غير الممثلة للمكمن.",
+    "example": "Unit slope on a log-log plot indicates storage.",
+    "notes": "الإغلاق في القاع يقلل تأثيره."
+  },
+  {
+    "id": "reservoir-pressure",
+    "term_en": "Reservoir Pressure",
+    "term_ar": "ضغط المكمن",
+    "category": "well-testing",
+    "definition_en": "Pressure of fluids within the reservoir pores.",
+    "definition_ar": "ضغط الموائع داخل مسام المكمن.",
+    "formula": "Pressure gradient = P / Depth",
+    "unit": "psi",
+    "related_terms": [
+      "buildup test",
+      "material balance"
+    ],
+    "applications": "تحديد طاقة المكمن وخطة الإنتاج.",
+    "example": "A normal water gradient is about 0.433–0.465 psi/ft.",
+    "notes": "يجب ذكر العمق المرجعي."
+  },
+  {
+    "id": "radius-of-investigation",
+    "term_en": "Radius of Investigation",
+    "term_ar": "نصف قطر الاستقصاء",
+    "category": "well-testing",
+    "definition_en": "Approximate distance into the reservoir sensed by a pressure transient.",
+    "definition_ar": "المسافة التقريبية التي تصل إليها استجابة الضغط العابر.",
+    "formula": "r = sqrt(k t / (948 φ μ ct))",
+    "unit": "ft",
+    "related_terms": [
+      "drawdown",
+      "buildup"
+    ],
+    "applications": "تخطيط مدة الاختبار.",
+    "example": "t in hours and k in mD for this form.",
+    "notes": "تقدير تقريبي يفترض مكمناً متجانساً."
+  },
+  {
+    "id": "absolute-open-flow-aof",
+    "term_en": "Absolute Open Flow (AOF)",
+    "term_ar": "التدفق المطلق المفتوح",
+    "category": "well-testing",
+    "definition_en": "Theoretical well rate at zero sandface gauge pressure.",
+    "definition_ar": "معدل البئر النظري عندما ينخفض ضغط قاع البئر إلى الضغط الجوي.",
+    "formula": "q = C (Pr² − Pwf²)^n",
+    "unit": "Mscf/d",
+    "related_terms": [
+      "deliverability",
+      "gas well"
+    ],
+    "applications": "تقييم قدرة آبار الغاز.",
+    "example": "n usually lies between 0.5 and 1.",
+    "notes": "قيمة نظرية لا يُشغّل البئر عندها."
+  }
+]

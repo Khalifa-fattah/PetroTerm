@@ -1,0 +1,209 @@
+[
+  {
+    "id": "fixed-platform",
+    "term_en": "Fixed Platform",
+    "term_ar": "المنصة الثابتة",
+    "category": "offshore",
+    "definition_en": "An offshore structure supported directly on the seabed.",
+    "definition_ar": "منشأة بحرية ترتكز مباشرة على قاع البحر.",
+    "formula": "Designed for wave, wind, current and seismic loads.",
+    "unit": "m",
+    "related_terms": [
+      "jacket",
+      "topsides"
+    ],
+    "applications": "الحفر والإنتاج في المياه الضحلة.",
+    "example": "Steel jackets are piled to the seabed.",
+    "notes": "كلفتها ترتفع كثيراً مع العمق."
+  },
+  {
+    "id": "jack-up-rig",
+    "term_en": "Jack-Up Rig",
+    "term_ar": "الحفارة ذاتية الرفع",
+    "category": "offshore",
+    "definition_en": "A mobile rig with legs lowered to the seabed to raise the hull.",
+    "definition_ar": "حفارة متنقلة تنزل أرجلها إلى القاع وترفع بدنها فوق الماء.",
+    "formula": "Leg penetration checked by site survey.",
+    "unit": "m, ft",
+    "related_terms": [
+      "drilling rig",
+      "punch-through"
+    ],
+    "applications": "حفر المياه الضحلة.",
+    "example": "Typically used up to about 150 m depth.",
+    "notes": "انغراز الأرجل المفاجئ خطر رئيسي."
+  },
+  {
+    "id": "semi-submersible",
+    "term_en": "Semi-Submersible",
+    "term_ar": "المنصة نصف الغاطسة",
+    "category": "offshore",
+    "definition_en": "A floating unit with submerged pontoons for stability.",
+    "definition_ar": "وحدة طافية بعوامات مغمورة تمنحها الاستقرار.",
+    "formula": "Station keeping by mooring or dynamic positioning.",
+    "unit": "m",
+    "related_terms": [
+      "drillship",
+      "mooring"
+    ],
+    "applications": "الحفر في المياه العميقة.",
+    "example": "Less heave than a ship in rough seas.",
+    "notes": "تحتاج معوضات للحركة الرأسية."
+  },
+  {
+    "id": "drillship",
+    "term_en": "Drillship",
+    "term_ar": "سفينة الحفر",
+    "category": "offshore",
+    "definition_en": "A ship-shaped vessel equipped for drilling.",
+    "definition_ar": "سفينة مجهزة بمعدات الحفر.",
+    "formula": "Position held within a watch circle.",
+    "unit": "m",
+    "related_terms": [
+      "dynamic positioning",
+      "riser"
+    ],
+    "applications": "الحفر في المياه العميقة جداً.",
+    "example": "Can move quickly between locations.",
+    "notes": "أكثر تأثراً بالأمواج من نصف الغاطسة."
+  },
+  {
+    "id": "fpso",
+    "term_en": "FPSO",
+    "term_ar": "وحدة الإنتاج والتخزين والتفريغ العائمة",
+    "category": "offshore",
+    "definition_en": "A floating vessel that processes, stores and offloads oil.",
+    "definition_ar": "سفينة عائمة تعالج النفط وتخزنه وتفرغه للناقلات.",
+    "formula": "Offloading interval = Storage capacity / Daily production",
+    "unit": "bbl",
+    "related_terms": [
+      "shuttle tanker",
+      "turret",
+      "subsea"
+    ],
+    "applications": "تطوير الحقول البعيدة دون خط تصدير.",
+    "example": "1,000,000 bbl at 100,000 bbl/d fills in 10 days.",
+    "notes": "يشار إليها أيضاً بالعربية بالمنشأة العائمة."
+  },
+  {
+    "id": "tension-leg-platform-tlp",
+    "term_en": "Tension Leg Platform (TLP)",
+    "term_ar": "منصة الأرجل المشدودة",
+    "category": "offshore",
+    "definition_en": "A floating platform anchored by vertical tensioned tendons.",
+    "definition_ar": "منصة طافية مثبتة بأوتار رأسية مشدودة.",
+    "formula": "Tension = Buoyancy − Weight",
+    "unit": "kN",
+    "related_terms": [
+      "mooring",
+      "dry tree"
+    ],
+    "applications": "الإنتاج في المياه العميقة.",
+    "example": "Heave motion is very small.",
+    "notes": "حساسة لزيادة الأحمال."
+  },
+  {
+    "id": "riser",
+    "term_en": "Riser",
+    "term_ar": "أنبوب الصعود البحري",
+    "category": "offshore",
+    "definition_en": "A pipe connecting seabed equipment or well to the surface facility.",
+    "definition_ar": "أنبوب يصل معدات قاع البحر أو البئر بالمنشأة السطحية.",
+    "formula": "Designed for tension, current and fatigue.",
+    "unit": "m, in",
+    "related_terms": [
+      "subsea",
+      "BOP",
+      "VIV"
+    ],
+    "applications": "نقل الموائع بين القاع والسطح.",
+    "example": "Drilling and production risers differ.",
+    "notes": "إجهاد الاهتزاز من التيارات مهم."
+  },
+  {
+    "id": "subsea-tree",
+    "term_en": "Subsea Tree",
+    "term_ar": "شجرة رأس البئر تحت البحرية",
+    "category": "offshore",
+    "definition_en": "Valve assembly installed on a wellhead on the seabed.",
+    "definition_ar": "مجموعة صمامات مثبتة على رأس البئر في قاع البحر.",
+    "formula": "Rated for pressure, temperature and water depth.",
+    "unit": "psi, m",
+    "related_terms": [
+      "christmas tree",
+      "umbilical",
+      "ROV"
+    ],
+    "applications": "التحكم بالآبار البحرية عن بعد.",
+    "example": "Controlled through an umbilical.",
+    "notes": "التدخل فيها مكلف."
+  },
+  {
+    "id": "remotely-operated-vehicle-rov",
+    "term_en": "Remotely Operated Vehicle (ROV)",
+    "term_ar": "المركبة المشغلة عن بعد",
+    "category": "offshore",
+    "definition_en": "A tethered underwater robot controlled from the surface.",
+    "definition_ar": "روبوت تحت الماء مربوط بكيبل ويُتحكم فيه من السطح.",
+    "formula": "Selected by depth rating and power.",
+    "unit": "m, hp",
+    "related_terms": [
+      "subsea",
+      "inspection"
+    ],
+    "applications": "الفحص والتدخل في الأعماق.",
+    "example": "Operates valves on subsea trees.",
+    "notes": "التيارات القوية تحد من عمله."
+  },
+  {
+    "id": "dynamic-positioning",
+    "term_en": "Dynamic Positioning",
+    "term_ar": "التموضع الديناميكي",
+    "category": "offshore",
+    "definition_en": "Computer-controlled thrusters that keep a vessel on location.",
+    "definition_ar": "دافعات يتحكم فيها الحاسوب لإبقاء السفينة في موقعها.",
+    "formula": "Thrust balances wind, wave and current forces.",
+    "unit": "m offset",
+    "related_terms": [
+      "drillship",
+      "thruster"
+    ],
+    "applications": "تثبيت الوحدات دون مراسٍ.",
+    "example": "DP class 3 has higher redundancy.",
+    "notes": "فقدان الموقع قد يستلزم فصلاً طارئاً."
+  },
+  {
+    "id": "water-depth-classification",
+    "term_en": "Water Depth Classification",
+    "term_ar": "تصنيف أعماق المياه",
+    "category": "offshore",
+    "definition_en": "Grouping offshore projects by water depth.",
+    "definition_ar": "تصنيف المشاريع البحرية حسب عمق الماء.",
+    "formula": "Thresholds vary by source and regulator.",
+    "unit": "m",
+    "related_terms": [
+      "deepwater",
+      "shallow water"
+    ],
+    "applications": "اختيار نوع الحفارة والمنشأة.",
+    "example": "Deepwater often means more than about 300–500 m.",
+    "notes": "لا يوجد حد عالمي موحد."
+  },
+  {
+    "id": "umbilical",
+    "term_en": "Umbilical",
+    "term_ar": "الكيبل المتعدد تحت البحري",
+    "category": "offshore",
+    "definition_en": "A bundle of hydraulic lines, chemical tubes and cables to subsea equipment.",
+    "definition_ar": "حزمة خطوط هيدروليكية وأنابيب كيماويات وكابلات للمعدات تحت البحرية.",
+    "formula": "Designed for tension, fatigue and compatibility.",
+    "unit": "km",
+    "related_terms": [
+      "subsea tree",
+      "chemical injection"
+    ],
+    "applications": "الطاقة والتحكم وحقن المواد.",
+    "example": "Carries methanol to prevent hydrates.",
+    "notes": "تلفها قد يوقف عدة آبار."
+  }
+]

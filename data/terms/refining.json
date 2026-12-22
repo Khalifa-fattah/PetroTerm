@@ -1,0 +1,213 @@
+[
+  {
+    "id": "atmospheric-distillation",
+    "term_en": "Atmospheric Distillation",
+    "term_ar": "التقطير الجوي",
+    "category": "refining",
+    "definition_en": "First refinery separation of crude by boiling range near atmospheric pressure.",
+    "definition_ar": "أول فصل للخام في المصفاة حسب مدى الغليان قرب الضغط الجوي.",
+    "formula": "Yield = Product volume / Crude feed × 100%",
+    "unit": "vol%",
+    "related_terms": [
+      "distillation",
+      "naphtha",
+      "residue"
+    ],
+    "applications": "إنتاج النافثا والكيروسين والديزل.",
+    "example": "Lighter products leave near the top.",
+    "notes": "لا يكسر الجزيئات بل يفصلها."
+  },
+  {
+    "id": "vacuum-distillation",
+    "term_en": "Vacuum Distillation",
+    "term_ar": "التقطير الفراغي",
+    "category": "refining",
+    "definition_en": "Distillation of atmospheric residue under reduced pressure.",
+    "definition_ar": "تقطير متبقي التقطير الجوي تحت ضغط منخفض.",
+    "formula": "Lower pressure lowers boiling temperature.",
+    "unit": "mmHg",
+    "related_terms": [
+      "residue",
+      "gas oil",
+      "cracking"
+    ],
+    "applications": "استخلاص زيوت ثقيلة دون تكسير حراري.",
+    "example": "Vacuum gas oil feeds the FCC.",
+    "notes": "المتبقي يستخدم للأسفلت أو التكويك."
+  },
+  {
+    "id": "fluid-catalytic-cracking-fcc",
+    "term_en": "Fluid Catalytic Cracking (FCC)",
+    "term_ar": "التكسير الحفزي المائع",
+    "category": "refining",
+    "definition_en": "Conversion of heavy fractions into lighter products using a fluidized catalyst.",
+    "definition_ar": "تحويل القطفات الثقيلة إلى منتجات أخف بمحفز مائع.",
+    "formula": "Conversion = (Feed − Unconverted heavy product) / Feed × 100%",
+    "unit": "vol%",
+    "related_terms": [
+      "catalyst",
+      "gasoline",
+      "regenerator"
+    ],
+    "applications": "زيادة إنتاج البنزين.",
+    "example": "Coke is burned off the catalyst in the regenerator.",
+    "notes": "من أهم وحدات التحويل."
+  },
+  {
+    "id": "hydrocracking",
+    "term_en": "Hydrocracking",
+    "term_ar": "التكسير الهيدروجيني",
+    "category": "refining",
+    "definition_en": "Cracking in the presence of hydrogen and a catalyst.",
+    "definition_ar": "تكسير بوجود الهيدروجين ومحفز.",
+    "formula": "Hydrogen consumption = H2 in − H2 out",
+    "unit": "scf/bbl",
+    "related_terms": [
+      "hydrogen",
+      "diesel",
+      "catalyst"
+    ],
+    "applications": "إنتاج ديزل ووقود طائرات عالي الجودة.",
+    "example": "Operates at high pressure.",
+    "notes": "استهلاك الهيدروجين كلفة رئيسية."
+  },
+  {
+    "id": "catalytic-reforming",
+    "term_en": "Catalytic Reforming",
+    "term_ar": "الإصلاح الحفزي",
+    "category": "refining",
+    "definition_en": "Rearranging naphtha molecules to raise octane number.",
+    "definition_ar": "إعادة ترتيب جزيئات النافثا لرفع العدد الأوكتاني.",
+    "formula": "Naphthenes → Aromatics + H2",
+    "unit": "RON",
+    "related_terms": [
+      "octane number",
+      "naphtha",
+      "BTX"
+    ],
+    "applications": "إنتاج مكونات البنزين والعطريات.",
+    "example": "A major refinery hydrogen source.",
+    "notes": "يتطلب لقيماً منخفض الكبريت لحماية المحفز."
+  },
+  {
+    "id": "hydrotreating",
+    "term_en": "Hydrotreating",
+    "term_ar": "المعالجة بالهيدروجين",
+    "category": "refining",
+    "definition_en": "Removing sulfur, nitrogen and other impurities with hydrogen.",
+    "definition_ar": "إزالة الكبريت والنيتروجين والشوائب بالهيدروجين.",
+    "formula": "R-S + H2 → R-H + H2S (simplified)",
+    "unit": "ppm S",
+    "related_terms": [
+      "sulfur",
+      "catalyst",
+      "HDS"
+    ],
+    "applications": "مطابقة مواصفات الوقود.",
+    "example": "Ultra-low sulfur diesel is made this way.",
+    "notes": "لا يهدف أساساً إلى تكسير الجزيئات."
+  },
+  {
+    "id": "octane-number",
+    "term_en": "Octane Number",
+    "term_ar": "العدد الأوكتاني",
+    "category": "refining",
+    "definition_en": "A measure of gasoline resistance to knocking.",
+    "definition_ar": "مقياس مقاومة البنزين للطرق في المحرك.",
+    "formula": "AKI = (RON + MON) / 2",
+    "unit": "RON, MON",
+    "related_terms": [
+      "reforming",
+      "knock"
+    ],
+    "applications": "تحديد درجة البنزين.",
+    "example": "RON 95 is a common grade.",
+    "notes": "رقم أعلى لا يعني طاقة أكثر."
+  },
+  {
+    "id": "cetane-number",
+    "term_en": "Cetane Number",
+    "term_ar": "العدد السيتاني",
+    "category": "refining",
+    "definition_en": "A measure of diesel ignition quality.",
+    "definition_ar": "مقياس جودة اشتعال الديزل.",
+    "formula": "Measured in a standard test engine.",
+    "unit": "number",
+    "related_terms": [
+      "diesel",
+      "ignition delay"
+    ],
+    "applications": "تقييم وقود الديزل.",
+    "example": "Higher cetane means shorter ignition delay.",
+    "notes": "يختلف عن دليل السيتان المحسوب."
+  },
+  {
+    "id": "alkylation",
+    "term_en": "Alkylation",
+    "term_ar": "الألكلة",
+    "category": "refining",
+    "definition_en": "Combining light olefins with isobutane into high-octane components.",
+    "definition_ar": "دمج الأوليفينات الخفيفة مع الأيزوبيوتان لإنتاج مكونات عالية الأوكتان.",
+    "formula": "Olefin + Isobutane → Alkylate",
+    "unit": "vol%",
+    "related_terms": [
+      "octane number",
+      "FCC"
+    ],
+    "applications": "تحسين مزيج البنزين.",
+    "example": "Uses an acid catalyst.",
+    "notes": "أحماضها تتطلب إجراءات سلامة صارمة."
+  },
+  {
+    "id": "coking",
+    "term_en": "Coking",
+    "term_ar": "التكويك",
+    "category": "refining",
+    "definition_en": "Severe thermal cracking of residue producing lighter liquids and coke.",
+    "definition_ar": "تكسير حراري شديد للمتبقي ينتج سوائل أخف وفحم بترولي.",
+    "formula": "Coke yield is estimated from Conradson carbon residue.",
+    "unit": "wt%",
+    "related_terms": [
+      "residue",
+      "petroleum coke",
+      "CCR"
+    ],
+    "applications": "معالجة المتبقيات الثقيلة.",
+    "example": "Delayed coking uses alternating drums.",
+    "notes": "الفحم المنتج يختلف في جودته."
+  },
+  {
+    "id": "gross-refining-margin",
+    "term_en": "Gross Refining Margin",
+    "term_ar": "هامش التكرير الإجمالي",
+    "category": "refining",
+    "definition_en": "Difference between product value and crude cost per barrel.",
+    "definition_ar": "الفرق بين قيمة المنتجات وتكلفة الخام للبرميل.",
+    "formula": "GRM = Σ(Yield × Price) − Crude cost",
+    "unit": "USD/bbl",
+    "related_terms": [
+      "crack spread",
+      "yield"
+    ],
+    "applications": "تقييم ربحية المصفاة.",
+    "example": "Products worth 92 and crude 80 give 12 USD/bbl.",
+    "notes": "لا يشمل تكاليف التشغيل."
+  },
+  {
+    "id": "flash-point",
+    "term_en": "Flash Point",
+    "term_ar": "نقطة الوميض",
+    "category": "refining",
+    "definition_en": "Lowest temperature at which vapours ignite momentarily with an ignition source.",
+    "definition_ar": "أدنى حرارة تشتعل عندها الأبخرة لحظياً بوجود مصدر إشعال.",
+    "formula": "Measured by closed or open cup methods.",
+    "unit": "°C",
+    "related_terms": [
+      "safety",
+      "storage"
+    ],
+    "applications": "تصنيف خطورة الوقود وتخزينه.",
+    "example": "Gasoline has a flash point far below 0 °C.",
+    "notes": "تختلف عن درجة الاشتعال الذاتي."
+  }
+]

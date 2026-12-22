@@ -1,0 +1,219 @@
+[
+  {
+    "id": "gamma-ray-log",
+    "term_en": "Gamma Ray Log",
+    "term_ar": "سجل أشعة غاما",
+    "category": "petrophysics",
+    "definition_en": "A wireline or logging-while-drilling measurement of natural gamma radiation from formations.",
+    "definition_ar": "قياس للاستشعاع الطبيعي المنبعث من التكوينات، ويستخدم غالباً للتمييز بين الصخور الطينية والنظيفة.",
+    "formula": "Vsh = (GRlog − GRclean) / (GRshale − GRclean) (linear index)",
+    "unit": "API units",
+    "related_terms": [
+      "Shale volume",
+      "spontaneous potential",
+      "lithology"
+    ],
+    "applications": "تحديد الطبقات الطينية والمساعدة في تفسير الليثولوجيا.",
+    "example": "If GRlog=60, GRclean=20 and GRshale=100 API, linear Vsh=0.50.",
+    "notes": "هذه صيغة خطية مبسطة؛ توجد نماذج تصحيحية حسب العمر الجيولوجي."
+  },
+  {
+    "id": "shale-volume-vsh",
+    "term_en": "Shale Volume (Vsh)",
+    "term_ar": "الحجم الحجمي للطين",
+    "category": "petrophysics",
+    "definition_en": "The fraction of formation bulk volume occupied by shale or clay-rich material, depending on the model.",
+    "definition_ar": "نسبة حجم الطين أو الصخور الطينية إلى الحجم الكلي للتكوين وفق نموذج التفسير المستخدم.",
+    "formula": "Linear GR index: Vsh = (GRlog − GRclean)/(GRshale − GRclean)",
+    "unit": "fraction or %",
+    "related_terms": [
+      "Gamma ray",
+      "porosity",
+      "net pay"
+    ],
+    "applications": "تصحيح تفسير المسامية وتحديد صافي الطبقة.",
+    "example": "Using GRlog=60, GRclean=20, GRshale=100 gives Vsh=0.5.",
+    "notes": "يجب اختيار نموذج مناسب للعمر الجيولوجي والليثولوجيا."
+  },
+  {
+    "id": "archie-equation",
+    "term_en": "Archie Equation",
+    "term_ar": "معادلة آرشي",
+    "category": "petrophysics",
+    "definition_en": "An empirical relationship used to estimate water saturation in clean, water-wet formations from resistivity and porosity.",
+    "definition_ar": "علاقة تجريبية لتقدير التشبع المائي في التكوينات النظيفة باستخدام المقاومية والمسامية ومعاملات آرشي.",
+    "formula": "Sw = [(a Rw)/(φ^m Rt)]^(1/n)",
+    "unit": "fraction",
+    "related_terms": [
+      "Formation factor",
+      "cementation exponent",
+      "saturation exponent",
+      "resistivity"
+    ],
+    "applications": "تفسير سجلات المقاومية وتقدير التشبع المائي.",
+    "example": "For a=1, Rw=0.1 Ω·m, φ=0.2, m=2, Rt=10 Ω·m, n=2: Sw≈0.158.",
+    "notes": "لا تُطبق دون تحفظ في الصخور الطينية أو التكوينات المعقدة."
+  },
+  {
+    "id": "resistivity",
+    "term_en": "Resistivity",
+    "term_ar": "المقاومية الكهربائية",
+    "category": "petrophysics",
+    "definition_en": "A measure of how strongly a material opposes electric current flow.",
+    "definition_ar": "مقياس مقاومة المادة لمرور التيار الكهربائي. تتأثر مقاومية التكوين بنوع الموائع وتشبعها وملوحة الماء وبنية الصخور.",
+    "formula": "R = ρe L / A (uniform conductor)",
+    "unit": "Ω·m",
+    "related_terms": [
+      "Archie equation",
+      "water saturation",
+      "formation factor"
+    ],
+    "applications": "تفسير محتوى الموائع وتقدير التشبع المائي.",
+    "example": "For a uniform sample, resistivity is resistance multiplied by cross-sectional area and divided by length.",
+    "notes": "لا تخلط بين المقاومة الكهربائية والمقاومية."
+  },
+  {
+    "id": "density-log",
+    "term_en": "Density Log",
+    "term_ar": "سجل الكثافة",
+    "category": "petrophysics",
+    "definition_en": "A log measuring formation bulk density using gamma-ray scattering.",
+    "definition_ar": "سجل يقيس الكثافة الكلية للتكوين اعتماداً على تشتت أشعة غاما.",
+    "formula": "φD = (ρma − ρb) / (ρma − ρf)",
+    "unit": "g/cm³",
+    "related_terms": [
+      "porosity",
+      "neutron log",
+      "matrix density"
+    ],
+    "applications": "حساب المسامية وتحديد الليثولوجيا.",
+    "example": "With ρma=2.65, ρb=2.32, ρf=1.0, φD = 20%.",
+    "notes": "يتأثر بتوسع جدار البئر."
+  },
+  {
+    "id": "neutron-log",
+    "term_en": "Neutron Log",
+    "term_ar": "سجل النيوترون",
+    "category": "petrophysics",
+    "definition_en": "A log responding mainly to hydrogen content of the formation.",
+    "definition_ar": "سجل يستجيب أساساً لمحتوى الهيدروجين في التكوين.",
+    "formula": "Calibrated to porosity for a chosen matrix.",
+    "unit": "porosity units",
+    "related_terms": [
+      "density log",
+      "gas effect",
+      "porosity"
+    ],
+    "applications": "تقدير المسامية وكشف الغاز.",
+    "example": "Density-neutron crossover may indicate gas.",
+    "notes": "الطين يرفع القراءة ظاهرياً."
+  },
+  {
+    "id": "sonic-log",
+    "term_en": "Sonic Log",
+    "term_ar": "السجل الصوتي",
+    "category": "petrophysics",
+    "definition_en": "A log measuring the travel time of sound waves through the formation.",
+    "definition_ar": "سجل يقيس زمن انتقال الموجات الصوتية عبر التكوين.",
+    "formula": "Wyllie: φ = (Δt − Δtma) / (Δtf − Δtma)",
+    "unit": "µs/ft",
+    "related_terms": [
+      "porosity",
+      "seismic tie",
+      "rock mechanics"
+    ],
+    "applications": "حساب المسامية وربط الآبار بالمسح السيزمي.",
+    "example": "Higher transit time often means higher porosity.",
+    "notes": "معادلة ويلي تحتاج تصحيحاً للصخور غير المتماسكة."
+  },
+  {
+    "id": "spontaneous-potential-sp",
+    "term_en": "Spontaneous Potential (SP)",
+    "term_ar": "الجهد الذاتي",
+    "category": "petrophysics",
+    "definition_en": "Naturally occurring voltage measured in a borehole with conductive mud.",
+    "definition_ar": "فرق جهد طبيعي يُقاس في البئر المملوءة بطين موصل.",
+    "formula": "SSP = −K log(Rmf / Rw)",
+    "unit": "mV",
+    "related_terms": [
+      "Rw",
+      "shale baseline",
+      "permeable zone"
+    ],
+    "applications": "تمييز الطبقات المنفذة وتقدير مقاومية ماء التكوين.",
+    "example": "Deflection from shale baseline suggests permeability.",
+    "notes": "لا يعمل في الطين الزيتي."
+  },
+  {
+    "id": "caliper-log",
+    "term_en": "Caliper Log",
+    "term_ar": "سجل قطر البئر",
+    "category": "petrophysics",
+    "definition_en": "A measurement of borehole diameter versus depth.",
+    "definition_ar": "قياس قطر البئر مع العمق.",
+    "formula": "Washout = Measured diameter − Bit size",
+    "unit": "in",
+    "related_terms": [
+      "washout",
+      "mudcake",
+      "cement volume"
+    ],
+    "applications": "تصحيح السجلات وحساب حجم الإسمنت.",
+    "example": "A reading below bit size may indicate mudcake.",
+    "notes": "مهم لضبط جودة بقية السجلات."
+  },
+  {
+    "id": "net-pay",
+    "term_en": "Net Pay",
+    "term_ar": "السماكة المنتجة الصافية",
+    "category": "petrophysics",
+    "definition_en": "Thickness of reservoir meeting cutoffs for porosity, shale and saturation.",
+    "definition_ar": "سماكة المكمن المستوفية لحدود القطع في المسامية والطينية والتشبع.",
+    "formula": "Net-to-gross = Net thickness / Gross thickness",
+    "unit": "m, ft",
+    "related_terms": [
+      "cutoff",
+      "porosity",
+      "Vsh"
+    ],
+    "applications": "إدخال أساسي لحساب الكميات.",
+    "example": "20 m net within 50 m gross gives NTG = 0.4.",
+    "notes": "قيم القطع خاصة بكل حقل."
+  },
+  {
+    "id": "core-analysis",
+    "term_en": "Core Analysis",
+    "term_ar": "تحليل اللباب الصخري",
+    "category": "petrophysics",
+    "definition_en": "Laboratory measurement of properties on rock samples cut from the well.",
+    "definition_ar": "قياس خصائص عينات صخرية مأخوذة من البئر في المختبر.",
+    "formula": "Routine (RCAL) and special (SCAL) analyses.",
+    "unit": "%, mD",
+    "related_terms": [
+      "porosity",
+      "permeability",
+      "SCAL"
+    ],
+    "applications": "معايرة سجلات الآبار.",
+    "example": "SCAL measures relative permeability and capillary pressure.",
+    "notes": "يجب مراعاة الفرق بين ظروف المختبر والمكمن."
+  },
+  {
+    "id": "nuclear-magnetic-resonance-log",
+    "term_en": "Nuclear Magnetic Resonance Log",
+    "term_ar": "سجل الرنين المغناطيسي النووي",
+    "category": "petrophysics",
+    "definition_en": "A log measuring hydrogen nuclei relaxation to evaluate pore fluids.",
+    "definition_ar": "سجل يقيس استرخاء أنوية الهيدروجين لتقييم موائع المسام.",
+    "formula": "T2 distribution relates to pore size.",
+    "unit": "ms",
+    "related_terms": [
+      "bound water",
+      "free fluid",
+      "porosity"
+    ],
+    "applications": "التمييز بين الموائع الحرة والمقيدة.",
+    "example": "Long T2 times often indicate large pores.",
+    "notes": "عمق استقصائه ضحل."
+  }
+]

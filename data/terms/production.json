@@ -1,0 +1,274 @@
+[
+  {
+    "id": "production-rate",
+    "term_en": "Production Rate",
+    "term_ar": "معدل الإنتاج",
+    "category": "production",
+    "definition_en": "The volume or mass of fluid produced per unit time.",
+    "definition_ar": "حجم أو كتلة المائع المنتج خلال وحدة زمنية. قد يُذكر للنفط أو الغاز أو الماء.",
+    "formula": "q = Produced volume / Time",
+    "unit": "bbl/d, STB/d, Sm³/d, scf/d",
+    "related_terms": [
+      "Decline rate",
+      "productivity index",
+      "water cut"
+    ],
+    "applications": "متابعة أداء البئر والمنشأة ومقارنة الإنتاج بالخطة.",
+    "example": "If 600 bbl are produced in 24 h, average rate=25 bbl/h or 600 bbl/d.",
+    "notes": "حدد نوع المائع والظروف المرجعية."
+  },
+  {
+    "id": "productivity-index-pi",
+    "term_en": "Productivity Index (PI)",
+    "term_ar": "معامل إنتاجية البئر",
+    "category": "production",
+    "definition_en": "A measure of well deliverability, often defined as production rate divided by pressure drawdown for single-phase liquid flow.",
+    "definition_ar": "مقياس لقدرة البئر على الإنتاج، ويُعرّف غالباً بأنه معدل الإنتاج مقسوماً على فرق الضغط بين ضغط المكمن وضغط قاع البئر الجاري.",
+    "formula": "PI = q / (Pr − Pwf)",
+    "unit": "STB/d/psi or m³/d/MPa",
+    "related_terms": [
+      "Drawdown",
+      "skin",
+      "permeability",
+      "inflow performance"
+    ],
+    "applications": "تقييم إنتاجية البئر ومقارنة أدائه.",
+    "example": "If q=500 STB/d and drawdown=100 psi, PI=5 STB/d/psi.",
+    "notes": "التعريف البسيط مناسب للجريان السائل أحادي الطور وفي نطاق خطي."
+  },
+  {
+    "id": "water-cut",
+    "term_en": "Water Cut",
+    "term_ar": "نسبة الماء في الإنتاج",
+    "category": "production",
+    "definition_en": "The fraction of produced liquid volume that is water.",
+    "definition_ar": "نسبة حجم الماء إلى الحجم الكلي للسوائل المنتجة (نفط + ماء).",
+    "formula": "Water cut = qw / (qo + qw) × 100%",
+    "unit": "%",
+    "related_terms": [
+      "Water-oil ratio",
+      "water breakthrough",
+      "separation"
+    ],
+    "applications": "مراقبة إنتاج الماء وتقييم أداء المكمن ومعالجة السوائل.",
+    "example": "If water=30 bbl/d and oil=70 bbl/d, water cut=30%.",
+    "notes": "تُحسب على أساس أحجام السوائل وبشروط قياس متوافقة."
+  },
+  {
+    "id": "water-oil-ratio-wor",
+    "term_en": "Water-Oil Ratio (WOR)",
+    "term_ar": "نسبة الماء إلى النفط",
+    "category": "production",
+    "definition_en": "The produced water volume divided by produced oil volume.",
+    "definition_ar": "نسبة حجم الماء المنتج إلى حجم النفط المنتج.",
+    "formula": "WOR = qw / qo",
+    "unit": "bbl water/bbl oil",
+    "related_terms": [
+      "Water cut",
+      "water breakthrough",
+      "coning"
+    ],
+    "applications": "تحليل تغير إنتاج الماء بالنسبة للنفط.",
+    "example": "If water rate=40 bbl/d and oil rate=80 bbl/d, WOR=0.5.",
+    "notes": "لا تساوي Water Cut؛ العلاقة بينهما غير خطية."
+  },
+  {
+    "id": "gas-oil-ratio-gor",
+    "term_en": "Gas-Oil Ratio (GOR)",
+    "term_ar": "نسبة الغاز إلى النفط",
+    "category": "production",
+    "definition_en": "The volume of produced gas divided by the corresponding oil volume.",
+    "definition_ar": "حجم الغاز المنتج مقسوماً على حجم النفط المنتج خلال الفترة نفسها.",
+    "formula": "GOR = qg / qo",
+    "unit": "scf/STB, Sm³/Sm³",
+    "related_terms": [
+      "Solution GOR",
+      "separator conditions",
+      "gas lift"
+    ],
+    "applications": "توصيف إنتاج البئر ومراقبة تغير سلوك الموائع.",
+    "example": "If gas=300,000 scf/d and oil=1,000 STB/d, GOR=300 scf/STB.",
+    "notes": "يجب توحيد الفترة الزمنية وتحديد شروط القياس."
+  },
+  {
+    "id": "decline-rate",
+    "term_en": "Decline Rate",
+    "term_ar": "معدل تناقص الإنتاج",
+    "category": "production",
+    "definition_en": "The rate at which production decreases with time.",
+    "definition_ar": "معدل انخفاض الإنتاج مع الزمن، ويستخدم في تحليل الأداء والتنبؤ بالإنتاج المستقبلي.",
+    "formula": "Nominal decline: D = -(1/q)(dq/dt)",
+    "unit": "1/time or %/time",
+    "related_terms": [
+      "Decline curve analysis",
+      "exponential decline",
+      "reserves"
+    ],
+    "applications": "تقدير الإنتاج المستقبلي والاحتياطيات القابلة للاستخراج.",
+    "example": "For exponential decline, q(t)=qi e^(-Dt).",
+    "notes": "تختلف النماذج بين التناقص الأسي والهايبروليكي والهندسي."
+  },
+  {
+    "id": "artificial-lift",
+    "term_en": "Artificial Lift",
+    "term_ar": "الرفع الاصطناعي",
+    "category": "production",
+    "definition_en": "Methods used to increase or sustain production when reservoir energy is insufficient.",
+    "definition_ar": "طرق تُستخدم لرفع الموائع إلى السطح عندما لا تكفي طاقة المكمن وحدها لتحقيق معدل الإنتاج المطلوب.",
+    "formula": "Method-specific design calculations.",
+    "unit": "System-dependent",
+    "related_terms": [
+      "ESP",
+      "gas lift",
+      "sucker-rod pump",
+      "well performance"
+    ],
+    "applications": "تحسين إنتاج الآبار وتقليل الضغط المطلوب للجريان.",
+    "example": "Examples include electrical submersible pumps and gas lift systems.",
+    "notes": "اختيار الطريقة يتطلب دراسة موائع البئر والعمق ومعدل الإنتاج."
+  },
+  {
+    "id": "inflow-performance-relationship-ipr",
+    "term_en": "Inflow Performance Relationship (IPR)",
+    "term_ar": "علاقة أداء التدفق الداخلي",
+    "category": "production",
+    "definition_en": "Relationship between bottomhole flowing pressure and production rate.",
+    "definition_ar": "العلاقة بين ضغط قاع البئر أثناء الإنتاج ومعدل التدفق.",
+    "formula": "Vogel: q/qmax = 1 − 0.2(Pwf/Pr) − 0.8(Pwf/Pr)²",
+    "unit": "STB/d",
+    "related_terms": [
+      "PI",
+      "VLP",
+      "nodal analysis"
+    ],
+    "applications": "تحديد قدرة البئر الإنتاجية.",
+    "example": "Lower Pwf gives higher rate.",
+    "notes": "معادلة فوجل لمكامن الدفع بالغاز المذاب تحت ضغط الفقاعة."
+  },
+  {
+    "id": "nodal-analysis",
+    "term_en": "Nodal Analysis",
+    "term_ar": "التحليل العقدي",
+    "category": "production",
+    "definition_en": "Analysis of a production system by matching inflow and outflow at a chosen node.",
+    "definition_ar": "تحليل نظام الإنتاج بمطابقة التدفق الداخل والخارج عند نقطة محددة.",
+    "formula": "Operating point: IPR = VLP",
+    "unit": "STB/d, psi",
+    "related_terms": [
+      "IPR",
+      "VLP",
+      "tubing size"
+    ],
+    "applications": "تحسين حجم الأنابيب والخنق والرفع الصناعي.",
+    "example": "The intersection gives the expected rate.",
+    "notes": "دقته تعتمد على جودة بيانات الاختبار."
+  },
+  {
+    "id": "electrical-submersible-pump-esp",
+    "term_en": "Electrical Submersible Pump (ESP)",
+    "term_ar": "المضخة الغاطسة الكهربائية",
+    "category": "production",
+    "definition_en": "A downhole multistage centrifugal pump driven by an electric motor.",
+    "definition_ar": "مضخة طرد مركزي متعددة المراحل تعمل بمحرك كهربائي داخل البئر.",
+    "formula": "Total head = Number of stages × Head per stage",
+    "unit": "bbl/d, ft",
+    "related_terms": [
+      "artificial lift",
+      "VSD",
+      "gas separator"
+    ],
+    "applications": "إنتاج معدلات عالية من الآبار.",
+    "example": "Often used in high water-cut wells.",
+    "notes": "حساسة للرمل والغاز الحر."
+  },
+  {
+    "id": "gas-lift",
+    "term_en": "Gas Lift",
+    "term_ar": "الرفع بالغاز",
+    "category": "production",
+    "definition_en": "Injection of gas into the tubing to lighten the fluid column.",
+    "definition_ar": "حقن الغاز في أنابيب الإنتاج لتقليل كثافة عمود السائل.",
+    "formula": "Optimum GLR is found from lift performance curves.",
+    "unit": "MMscf/d",
+    "related_terms": [
+      "artificial lift",
+      "GLR",
+      "gas lift valve"
+    ],
+    "applications": "رفع الإنتاج في الآبار منخفضة الضغط.",
+    "example": "Gas lift handles sand better than many pumps.",
+    "notes": "يحتاج مصدر غاز وضواغط."
+  },
+  {
+    "id": "sucker-rod-pump",
+    "term_en": "Sucker Rod Pump",
+    "term_ar": "مضخة القضبان الماصة",
+    "category": "production",
+    "definition_en": "A reciprocating pump driven from surface by a string of rods.",
+    "definition_ar": "مضخة ترددية تحرك من السطح عبر سلسلة قضبان.",
+    "formula": "PD = 0.1166 × D² × S × N",
+    "unit": "bbl/d",
+    "related_terms": [
+      "artificial lift",
+      "pumping unit",
+      "dynamometer"
+    ],
+    "applications": "إنتاج الآبار منخفضة ومتوسطة المعدل.",
+    "example": "D in inches, stroke S in inches, N in strokes per minute.",
+    "notes": "المعادلة تعطي الإزاحة النظرية قبل تطبيق الكفاءة."
+  },
+  {
+    "id": "choke",
+    "term_en": "Choke",
+    "term_ar": "الخانق",
+    "category": "production",
+    "definition_en": "A restriction used to control flow rate and wellhead pressure.",
+    "definition_ar": "أداة تضييق تتحكم في معدل التدفق وضغط رأس البئر.",
+    "formula": "Critical flow correlations such as Gilbert are used.",
+    "unit": "1/64 in",
+    "related_terms": [
+      "wellhead",
+      "christmas tree",
+      "rate"
+    ],
+    "applications": "التحكم بالإنتاج وحماية المكمن والمعدات.",
+    "example": "A 32/64 in choke is half an inch.",
+    "notes": "التآكل بالرمل يغير فتحته الفعلية."
+  },
+  {
+    "id": "skin-factor",
+    "term_en": "Skin Factor",
+    "term_ar": "معامل الضرر",
+    "category": "production",
+    "definition_en": "A dimensionless measure of extra pressure drop or improvement near the wellbore.",
+    "definition_ar": "مقياس لا بعدي لهبوط الضغط الإضافي أو التحسن قرب البئر.",
+    "formula": "ΔPskin = 141.2 q μ B S / (k h)",
+    "unit": "dimensionless",
+    "related_terms": [
+      "well testing",
+      "stimulation",
+      "damage"
+    ],
+    "applications": "تقييم الحاجة إلى التحفيز.",
+    "example": "Positive skin indicates damage; negative indicates stimulation.",
+    "notes": "يشمل تأثيرات ليست كلها ضرراً في التكوين."
+  },
+  {
+    "id": "water-flooding",
+    "term_en": "Water Flooding",
+    "term_ar": "الغمر بالمياه",
+    "category": "production",
+    "definition_en": "Injection of water to maintain pressure and displace oil.",
+    "definition_ar": "حقن الماء للمحافظة على الضغط وإزاحة النفط نحو الآبار المنتجة.",
+    "formula": "VRR = Injected reservoir volume / Produced reservoir volume",
+    "unit": "res bbl",
+    "related_terms": [
+      "secondary recovery",
+      "injection well",
+      "VRR"
+    ],
+    "applications": "استخلاص ثانوي شائع.",
+    "example": "A five-spot pattern is a common layout.",
+    "notes": "توافق ماء الحقن مع ماء التكوين مهم."
+  }
+]
